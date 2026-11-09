@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "b35e6a61c9b5036202f1eaa744fdb9a32263f25367a3a2811b0e62531067dcb5",
+  "version": "3cc6ef9c869233cce23b96fe32638df5f51a8a297998fd78ef1ac1f4f0908cbb",
   "sites": [
     {
       "source_id": "clun",
@@ -1015,10 +1015,10 @@
       "type": 3,
       "engine": "Python",
       "jar": "https://clun.top/pg.jar",
-      "behavior_sha256": "6f3d3775f97d4aaff65bac563d304e02865af98765b4c562305d923727a6c1d3",
+      "behavior_sha256": "b182bff473ed6e8d003fa5d144001a50740cafc3ea9c93691427b2b2f8342a1c",
       "key": "clun__py_porn__6f3d3775f97d",
       "name": "肉视频[py] [一源/Python]",
-      "api": "https://clun.top/js/ss/肉视频.py",
+      "api": "https://clun.top/js/ss/porn.py",
       "status": "retained",
       "tool_reason": null
     },
@@ -5440,9 +5440,9 @@
       "key": "clun__py_porn__6f3d3775f97d",
       "source_id": "clun",
       "original_key": "py_porn",
-      "api": "https://clun.top/js/ss/肉视频.py",
+      "api": "https://clun.top/js/ss/porn.py",
       "engine": "Python",
-      "behavior_sha256": "6f3d3775f97d4aaff65bac563d304e02865af98765b4c562305d923727a6c1d3",
+      "behavior_sha256": "b182bff473ed6e8d003fa5d144001a50740cafc3ea9c93691427b2b2f8342a1c",
       "active": true
     },
     {
