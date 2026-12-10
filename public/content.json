@@ -2286,7 +2286,7 @@
         "type": "rect",
         "ratio": 1.77
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__PikPakShare__b1ab6af12f22",
@@ -2299,7 +2299,7 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass.a.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass.a.json.db.gz",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__PikPakShare1__6faae478d9e2",
@@ -2312,7 +2312,7 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass.a1.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass.a1.json.db.gz",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__PikPakShare18__28fce42c2c07",
@@ -2325,7 +2325,7 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass18.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/pikpakclass.a.json.db.gz",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__SambaShare__2ec044c6abe5",
@@ -2338,7 +2338,7 @@
       "filterable": 0,
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$https://raw.githubusercontent.com/qist/tvbox/master/json/sambashare.a.txt",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__csp_BtSow__03b10f0a328e",
@@ -2347,7 +2347,7 @@
       "api": "csp_BtSow",
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$1",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__csp_BtSearch__e8d7ad6e2298",
@@ -2356,7 +2356,7 @@
       "api": "csp_BtSearch",
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json$$$1",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__csp_Netflav__8fdd2099aaf4",
@@ -2368,7 +2368,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__SeHuaTang__4198a4d36c73",
@@ -2385,7 +2385,7 @@
         "type": "rect",
         "ratio": 1.5
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__Xojav__20afb7a3ce0e",
@@ -2402,7 +2402,7 @@
         "type": "rect",
         "ratio": 1.5
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__Cable__a5980ee2b6ed",
@@ -2414,7 +2414,7 @@
       "changeable": 1,
       "filterable": 0,
       "timeout": 60,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__AvTime__5b8978d643a4",
@@ -2423,7 +2423,7 @@
       "api": "csp_AvTime",
       "searchable": 1,
       "changeable": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__Top888__df0f86c9e743",
@@ -2432,7 +2432,7 @@
       "api": "csp_Top888",
       "searchable": 1,
       "changeable": 0,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__csp_JavBus__08ee6201dfc8",
@@ -2449,7 +2449,7 @@
       },
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__csp_JavDb__585b3f96504d",
@@ -2466,7 +2466,7 @@
       },
       "timeout": 60,
       "ext": "https://raw.githubusercontent.com/qist/tvbox/master/lib/token.json",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__泥巴__39d3352a0d4e",
@@ -2475,7 +2475,7 @@
       "api": "csp_NiNi",
       "searchable": 1,
       "ext": "1",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__玩偶__53e60ce1ad91",
@@ -2488,7 +2488,7 @@
         "type": "rect",
         "ratio": 1.309
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__18AV__c73762191b6f",
@@ -2501,7 +2501,7 @@
         "type": "rect",
         "ratio": 1.485
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__Jable__47b8851cea6a",
@@ -2514,7 +2514,7 @@
         "type": "rect",
         "ratio": 1.77
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__MissAV__9e8176c1f5f0",
@@ -2527,7 +2527,7 @@
         "type": "rect",
         "ratio": 1.78
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__Hanime__8d61ada770d9",
@@ -2540,40 +2540,36 @@
         "type": "rect",
         "ratio": 0.68
       },
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__drpy_js_ss直播__7dadaed04e3f",
       "name": "ss直播 [三源/JS]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/ss直播.js",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/ss直播.js",
       "timeout": 30,
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__drpy_js_Missav__631a465d1f6e",
       "name": "Missav [三源/JS]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/Missav.js",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/Missav.js",
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
       "name": "玩偶姐姐 [三源/JS]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js",
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "qist__drpy_js_朱古力__2e6e19edb220",
       "name": "朱古力 [三源/JS]",
       "type": 3,
-      "api": "https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js",
-      "ext": "https://raw.githubusercontent.com/qist/tvbox/master/js/朱古力.js",
-      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297"
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/朱古力.js",
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
       "key": "pray__量子__ced39c07d679",

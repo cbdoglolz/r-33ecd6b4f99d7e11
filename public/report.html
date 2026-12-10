@@ -1,15 +1,15 @@
 <!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>配置检查报告</title>
 <style>body{font:16px system-ui;max-width:1100px;margin:2em auto;padding:1em;line-height:1.7}table{border-collapse:collapse;width:100%}td,th{border:1px solid #bbb;padding:.5em;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#1465b0}</style>
-<h1>配置检查报告</h1><p>版本 3cc6ef9c869233cce23b96fe32638df5f51a8a297998fd78ef1ac1f4f0908cbb · 最近成功生成 2026-11-09T23:27:32+00:00</p>
+<h1>配置检查报告</h1><p>版本 9b59b19694b07f2c8d61de2699ae7722b655980b11b46ed7252ac72b1bea9579 · 最近成功生成 2026-12-10T16:55:16+00:00</p>
 <p>原始 302，精确去重 1，全量 301，内容入口 288。</p>
 <p>沿用原标识 301 个，新标识 0 个，停用 0 个。按来源和类型排列，同组保留原有顺序。</p>
-<p>本版新增 0 项，调整 1 项，移除 0 项；完整逐项记录在下方详情和 report.json。</p>
+<p>本版新增 0 项，调整 31 项，移除 0 项；完整逐项记录在下方详情和 report.json。</p>
 <p><a href="content.json">默认订阅 content.json</a> · <a href="tvbox.json">全量 tvbox.json</a> · <a href="report.json">详细报告</a> · <a href="manifest.json">来源清单</a></p>
 <table><tr><th>检查层级</th><th>本版状态</th></tr><tr><td>四源抓取、配置结构和数量一致性</td><td>通过</td></tr><tr><td>站点首页、分类和搜索接口</td><td>未逐站测试</td></tr><tr><td>电视实际播放</td><td>未实测</td></tr></table>
 <p>每天北京时间 10:17、22:17 计划检查，实际可能延迟。<a href="https://github.com/cbdoglolz/r-33ecd6b4f99d7e11/actions/workflows/update.yml">最近检查结果与手动更新</a>。这里的时间是内容生成时间，无变化时不重发网页；最新检查时间请看工作流和 check-运行ID 附件。</p>
 <p>仅配置聚合，未执行第三方 JAR/JS/Python，未完成电视首页、搜索或播放测试。内容优先不代表安全审计。全局 hosts/proxy/doh/rules/ijk 等未合并，依赖这些全局设置的站点可能需要进一步适配。本站若发布到 Pages 将公开可读。</p>
 <table><tr><th>来源</th><th>站点</th><th>本次使用地址</th><th>备用源</th></tr><tr><td>clun</td><td>87</td><td>https://clun.top/fun.json</td><td>False</td></tr><tr><td>wang</td><td>93</td><td>https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json</td><td>False</td></tr><tr><td>qist</td><td>61</td><td>https://raw.githubusercontent.com/qist/tvbox/master/9918.json</td><td>False</td></tr><tr><td>pray</td><td>61</td><td>https://raw.githubusercontent.com/prayby/TVbox/master/9918.json</td><td>False</td></tr></table>
-<p>未审计远程可执行依赖 77 个，HTTP 明文引用 64 处。所有依赖仅记录 URL；不是存活检测或安全认可。失败/最近检查时间请查看 Actions，本站保留最近成功版本。</p>
+<p>未审计远程可执行依赖 76 个，HTTP 明文引用 64 处。所有依赖仅记录 URL；不是存活检测或安全认可。失败/最近检查时间请查看 Actions，本站保留最近成功版本。</p>
 <details><summary>查看去重、备用实现与全局字段详情</summary><pre>{
   &quot;counts&quot;: {
     &quot;raw&quot;: 302,
@@ -174,11 +174,11 @@
           &quot;original_name&quot;: &quot;玩偶姐姐&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ef3169635d957ac47c189426ecf6d04134582832b630eaf517b278164c82fbb7&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;e57eb04fd9d9908179403abef75313b3bd84485cdad0ac39c2370f24ad2fab4f&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_玩偶姐姐__ef3169635d95&quot;,
           &quot;name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -264,8 +264,8 @@
           &quot;original_name&quot;: &quot;18AV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;c73762191b6f5f6df00f0dfae47b5d5ba7ab0ba1f4501bbfcde712dd8ae79ef8&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;fde72cc6e1f24b9308c26cf175f6ea71d16b219cc90abcce13cf0ba9b16e36a8&quot;,
           &quot;key&quot;: &quot;qist__18AV__c73762191b6f&quot;,
           &quot;name&quot;: &quot;18AV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Eighteen&quot;,
@@ -337,8 +337,8 @@
           &quot;original_name&quot;: &quot;JavBus&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;08ee6201dfc8fa7eca22ed5123677981720159093cfffbeda0c27961b041c484&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;3db5e89d125b1589fa1863744bf1c29fa8601b0a93a7769eb26b32fcf430fa38&quot;,
           &quot;key&quot;: &quot;qist__csp_JavBus__08ee6201dfc8&quot;,
           &quot;name&quot;: &quot;JavBus [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_JavBus&quot;,
@@ -393,8 +393,8 @@
           &quot;original_name&quot;: &quot;JavDb&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;585b3f96504db42752ba9df3a22a302f5fcad7412fc0ffabd608e1eac27f3884&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;6c01c0f063f20a061e1af1ed1357d549cf1ac45cc71498c25ab98d4c3a0e6866&quot;,
           &quot;key&quot;: &quot;qist__csp_JavDb__585b3f96504d&quot;,
           &quot;name&quot;: &quot;JavDb [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_JavDb&quot;,
@@ -449,8 +449,8 @@
           &quot;original_name&quot;: &quot;Netflav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8fdd2099aaf497177e7d355b2882faeac9a36f71a4f46d8234e151aef2ce12f6&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;856250064fc34b295812eb3eddbd4da1008ad98c25ecb0e4fe86b3f40b429ce6&quot;,
           &quot;key&quot;: &quot;qist__csp_Netflav__8fdd2099aaf4&quot;,
           &quot;name&quot;: &quot;Netflav [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Netflav&quot;,
@@ -1767,8 +1767,8 @@
           &quot;original_name&quot;: &quot;泥巴&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;39d3352a0d4e125cdf3a0782ed89c14bd426fa80e845615e4635f25055178f1d&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;25e9bf972165ab8d46f3485bb40e5f4e4eaca45d0870311cc0b568aeb964d872&quot;,
           &quot;key&quot;: &quot;qist__泥巴__39d3352a0d4e&quot;,
           &quot;name&quot;: &quot;泥巴 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_NiNi&quot;,
@@ -1823,8 +1823,8 @@
           &quot;original_name&quot;: &quot;玩偶&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;53e60ce1ad913dacf6788139498303d63bcaa6f129befa96cbb3c504619c6dcc&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;b6827244e8a6c159ded909ecfe418b0fd18be0082983f517559ce5b226dd7457&quot;,
           &quot;key&quot;: &quot;qist__玩偶__53e60ce1ad91&quot;,
           &quot;name&quot;: &quot;玩偶 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Doll&quot;,
@@ -1879,8 +1879,8 @@
           &quot;original_name&quot;: &quot;Jable&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;47b8851cea6ad4ea1e8d4181c9df354c3c9ffae8e8f138d9935ec4ba3b8ed759&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;c2cf6f7a342a7c1326a8a83fb6e3d3e443972b2c3b37e82f72e501e4934dc039&quot;,
           &quot;key&quot;: &quot;qist__Jable__47b8851cea6a&quot;,
           &quot;name&quot;: &quot;Jable [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Jable&quot;,
@@ -1935,8 +1935,8 @@
           &quot;original_name&quot;: &quot;MissAV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;9e8176c1f5f0e3982b5d58330d87c1eb006c945dd374ad036e286eb054f14c27&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;1ce6e4f0b44022ecb89577b2713d418bfe9a133e577089f93ef3952f7be913c6&quot;,
           &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
           &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Miss&quot;,
@@ -1952,11 +1952,11 @@
           &quot;original_name&quot;: &quot;Missav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;631a465d1f6e9d367126f26f4e823f8e24c8d44ce8d1501af2d5064130160604&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;d0b4ca3d6db35efc041f40fb24c0fe267d6a281cc0b5bd18c0e5008450a1a934&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_Missav__631a465d1f6e&quot;,
           &quot;name&quot;: &quot;Missav [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/Missav.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -2025,8 +2025,8 @@
           &quot;original_name&quot;: &quot;Hanime&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8d61ada770d98850f3fe0fe8a898ed978641025f18b71e3db2a23559b4b95e5b&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;2bcd68a9c4fb92ddb595bb5a5199c96a272f7bd8a30513f50c0794d5fccbaa54&quot;,
           &quot;key&quot;: &quot;qist__Hanime__8d61ada770d9&quot;,
           &quot;name&quot;: &quot;Hanime [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Hanime&quot;,
@@ -2120,8 +2120,8 @@
           &quot;original_name&quot;: &quot;推送&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ae3a1148626f0853a60cd2ab3ce632efba964acf69073fa87a029bba75cdc6b8&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;92a0a18645b9e161adb2e7f0903098bfea425996b03c378bd4ea3262dc65a2df&quot;,
           &quot;key&quot;: &quot;qist__push_agent__ae3a1148626f&quot;,
           &quot;name&quot;: &quot;推送 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Push&quot;,
@@ -2354,11 +2354,11 @@
           &quot;original_name&quot;: &quot;朱古力&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;2e6e19edb2208a7b866010dea08b5feb0d8bfd1e35a888ca203ad8b587b90054&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;4ba71412a13ee304d9261a2dc778a2c32f11d2bae90997aab443b856c4208fb5&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_朱古力__2e6e19edb220&quot;,
           &quot;name&quot;: &quot;朱古力 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/朱古力.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -2383,47 +2383,6 @@
     }
   ],
   &quot;kept_variants&quot;: [
-    {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;美少女&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;clun&quot;,
-          &quot;source_label&quot;: &quot;一源&quot;,
-          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;original_key&quot;: &quot;美少女&quot;,
-          &quot;original_name&quot;: &quot;美少女&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;8bb6d3fe17330ee044aeb123f64420a108450fac64c76a18eabffcf98b0a595d&quot;,
-          &quot;key&quot;: &quot;clun__美少女__8bb6d3fe1733&quot;,
-          &quot;name&quot;: &quot;美少女 [一源/API]&quot;,
-          &quot;api&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;clun&quot;,
-          &quot;source_label&quot;: &quot;一源&quot;,
-          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;original_key&quot;: &quot;美少女&quot;,
-          &quot;original_name&quot;: &quot;少女 | 采集&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;1ab57e1099954965a022a325880e487ba13097c501c881a04251b0a495a2c979&quot;,
-          &quot;key&quot;: &quot;clun__美少女__1ab57e109995&quot;,
-          &quot;name&quot;: &quot;少女 | 采集 [一源/API]&quot;,
-          &quot;api&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
     {
       &quot;group_by&quot;: &quot;api&quot;,
       &quot;value&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
@@ -2510,6 +2469,47 @@
           &quot;behavior_sha256&quot;: &quot;f8026d76e69709679b2fb3ce5911279a437406bbf8bfbe2de529ebac28cfcefd&quot;,
           &quot;key&quot;: &quot;pray__msnii.com__f8026d76e697&quot;,
           &quot;name&quot;: &quot;成人16 [四源/API]&quot;,
+          &quot;api&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;美少女&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;clun&quot;,
+          &quot;source_label&quot;: &quot;一源&quot;,
+          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;original_key&quot;: &quot;美少女&quot;,
+          &quot;original_name&quot;: &quot;美少女&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;8bb6d3fe17330ee044aeb123f64420a108450fac64c76a18eabffcf98b0a595d&quot;,
+          &quot;key&quot;: &quot;clun__美少女__8bb6d3fe1733&quot;,
+          &quot;name&quot;: &quot;美少女 [一源/API]&quot;,
+          &quot;api&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;clun&quot;,
+          &quot;source_label&quot;: &quot;一源&quot;,
+          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;original_key&quot;: &quot;美少女&quot;,
+          &quot;original_name&quot;: &quot;少女 | 采集&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;1ab57e1099954965a022a325880e487ba13097c501c881a04251b0a495a2c979&quot;,
+          &quot;key&quot;: &quot;clun__美少女__1ab57e109995&quot;,
+          &quot;name&quot;: &quot;少女 | 采集 [一源/API]&quot;,
           &quot;api&quot;: &quot;https://www.msnii.com/api/xml.php&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
@@ -2616,47 +2616,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;clun&quot;,
-          &quot;source_label&quot;: &quot;一源&quot;,
-          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
-          &quot;original_key&quot;: &quot;色猫&quot;,
-          &quot;original_name&quot;: &quot;色猫 | 采集&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;79ada826f4b6c37a4bf4304a5ba3dd20d10710d9cdaf09ad25d7fab0d1c5f7fe&quot;,
-          &quot;key&quot;: &quot;clun__色猫__79ada826f4b6&quot;,
-          &quot;name&quot;: &quot;色猫 | 采集 [一源/API]&quot;,
-          &quot;api&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;semaozy.com&quot;,
-          &quot;original_name&quot;: &quot;色猫(FQ)&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;7a28ccefa0d48e554bb87b93b7bc6b5be16e61bb1d040a106f412af093716145&quot;,
-          &quot;key&quot;: &quot;qist__semaozy.com__7a28ccefa0d4&quot;,
-          &quot;name&quot;: &quot;色猫(FQ) [三源/API]&quot;,
-          &quot;api&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;key&quot;,
       &quot;value&quot;: &quot;色猫&quot;,
       &quot;different_jars&quot;: false,
@@ -2692,6 +2651,47 @@
           &quot;key&quot;: &quot;clun__色猫__4bec8cdacf5c&quot;,
           &quot;name&quot;: &quot;色猫2 | 采集 [一源/API]&quot;,
           &quot;api&quot;: &quot;https://api.maozyapi.com/inc/apijson_vod.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;clun&quot;,
+          &quot;source_label&quot;: &quot;一源&quot;,
+          &quot;requested_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;used_url&quot;: &quot;https://clun.top/fun.json&quot;,
+          &quot;original_key&quot;: &quot;色猫&quot;,
+          &quot;original_name&quot;: &quot;色猫 | 采集&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;79ada826f4b6c37a4bf4304a5ba3dd20d10710d9cdaf09ad25d7fab0d1c5f7fe&quot;,
+          &quot;key&quot;: &quot;clun__色猫__79ada826f4b6&quot;,
+          &quot;name&quot;: &quot;色猫 | 采集 [一源/API]&quot;,
+          &quot;api&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;qist&quot;,
+          &quot;source_label&quot;: &quot;三源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;semaozy.com&quot;,
+          &quot;original_name&quot;: &quot;色猫(FQ)&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;7a28ccefa0d48e554bb87b93b7bc6b5be16e61bb1d040a106f412af093716145&quot;,
+          &quot;key&quot;: &quot;qist__semaozy.com__7a28ccefa0d4&quot;,
+          &quot;name&quot;: &quot;色猫(FQ) [三源/API]&quot;,
+          &quot;api&quot;: &quot;https://caiji.semaozy.net/inc/apijson_vod.php&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         }
@@ -3632,8 +3632,8 @@
           &quot;original_name&quot;: &quot;Jable&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;47b8851cea6ad4ea1e8d4181c9df354c3c9ffae8e8f138d9935ec4ba3b8ed759&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;c2cf6f7a342a7c1326a8a83fb6e3d3e443972b2c3b37e82f72e501e4934dc039&quot;,
           &quot;key&quot;: &quot;qist__Jable__47b8851cea6a&quot;,
           &quot;name&quot;: &quot;Jable [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Jable&quot;,
@@ -3707,8 +3707,8 @@
           &quot;original_name&quot;: &quot;MissAV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;9e8176c1f5f0e3982b5d58330d87c1eb006c945dd374ad036e286eb054f14c27&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;1ce6e4f0b44022ecb89577b2713d418bfe9a133e577089f93ef3952f7be913c6&quot;,
           &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
           &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Miss&quot;,
@@ -3806,8 +3806,8 @@
           &quot;original_name&quot;: &quot;XOJav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;20afb7a3ce0eeefdc44eb7e8153329fa56550d470276ee6d32e9221b3f60337f&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;6a06f8fdcae0220749a90cc99dbfec309f71a4bd3268d373648c4c132aaa68be&quot;,
           &quot;key&quot;: &quot;qist__Xojav__20afb7a3ce0e&quot;,
           &quot;name&quot;: &quot;XOJav [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Xojav&quot;,
@@ -3864,8 +3864,8 @@
           &quot;original_name&quot;: &quot;玩偶&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;53e60ce1ad913dacf6788139498303d63bcaa6f129befa96cbb3c504619c6dcc&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;b6827244e8a6c159ded909ecfe418b0fd18be0082983f517559ce5b226dd7457&quot;,
           &quot;key&quot;: &quot;qist__玩偶__53e60ce1ad91&quot;,
           &quot;name&quot;: &quot;玩偶 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Doll&quot;,
@@ -3922,11 +3922,11 @@
           &quot;original_name&quot;: &quot;玩偶姐姐&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ef3169635d957ac47c189426ecf6d04134582832b630eaf517b278164c82fbb7&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;e57eb04fd9d9908179403abef75313b3bd84485cdad0ac39c2370f24ad2fab4f&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_玩偶姐姐__ef3169635d95&quot;,
           &quot;name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -4202,8 +4202,8 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;csp_Eighteen&quot;,
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;18av&quot;,
       &quot;different_jars&quot;: true,
       &quot;sites&quot;: [
         {
@@ -4249,8 +4249,8 @@
           &quot;original_name&quot;: &quot;18AV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;c73762191b6f5f6df00f0dfae47b5d5ba7ab0ba1f4501bbfcde712dd8ae79ef8&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;fde72cc6e1f24b9308c26cf175f6ea71d16b219cc90abcce13cf0ba9b16e36a8&quot;,
           &quot;key&quot;: &quot;qist__18AV__c73762191b6f&quot;,
           &quot;name&quot;: &quot;18AV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Eighteen&quot;,
@@ -4341,8 +4341,8 @@
           &quot;original_name&quot;: &quot;18AV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;c73762191b6f5f6df00f0dfae47b5d5ba7ab0ba1f4501bbfcde712dd8ae79ef8&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;fde72cc6e1f24b9308c26cf175f6ea71d16b219cc90abcce13cf0ba9b16e36a8&quot;,
           &quot;key&quot;: &quot;qist__18AV__c73762191b6f&quot;,
           &quot;name&quot;: &quot;18AV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Eighteen&quot;,
@@ -4386,8 +4386,8 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;csp_JavBus&quot;,
+      &quot;group_by&quot;: &quot;name&quot;,
+      &quot;value&quot;: &quot;javbus&quot;,
       &quot;different_jars&quot;: true,
       &quot;sites&quot;: [
         {
@@ -4416,8 +4416,8 @@
           &quot;original_name&quot;: &quot;JavBus&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;08ee6201dfc8fa7eca22ed5123677981720159093cfffbeda0c27961b041c484&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;3db5e89d125b1589fa1863744bf1c29fa8601b0a93a7769eb26b32fcf430fa38&quot;,
           &quot;key&quot;: &quot;qist__csp_JavBus__08ee6201dfc8&quot;,
           &quot;name&quot;: &quot;JavBus [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_JavBus&quot;,
@@ -4474,8 +4474,8 @@
           &quot;original_name&quot;: &quot;JavDb&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;585b3f96504db42752ba9df3a22a302f5fcad7412fc0ffabd608e1eac27f3884&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;6c01c0f063f20a061e1af1ed1357d549cf1ac45cc71498c25ab98d4c3a0e6866&quot;,
           &quot;key&quot;: &quot;qist__csp_JavDb__585b3f96504d&quot;,
           &quot;name&quot;: &quot;JavDb [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_JavDb&quot;,
@@ -4502,8 +4502,8 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;name&quot;,
-      &quot;value&quot;: &quot;netflav&quot;,
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;csp_netflav&quot;,
       &quot;different_jars&quot;: true,
       &quot;sites&quot;: [
         {
@@ -4532,8 +4532,8 @@
           &quot;original_name&quot;: &quot;Netflav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8fdd2099aaf497177e7d355b2882faeac9a36f71a4f46d8234e151aef2ce12f6&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;856250064fc34b295812eb3eddbd4da1008ad98c25ecb0e4fe86b3f40b429ce6&quot;,
           &quot;key&quot;: &quot;qist__csp_Netflav__8fdd2099aaf4&quot;,
           &quot;name&quot;: &quot;Netflav [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Netflav&quot;,
@@ -4590,8 +4590,8 @@
           &quot;original_name&quot;: &quot;Hanime&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8d61ada770d98850f3fe0fe8a898ed978641025f18b71e3db2a23559b4b95e5b&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;2bcd68a9c4fb92ddb595bb5a5199c96a272f7bd8a30513f50c0794d5fccbaa54&quot;,
           &quot;key&quot;: &quot;qist__Hanime__8d61ada770d9&quot;,
           &quot;name&quot;: &quot;Hanime [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Hanime&quot;,
@@ -4618,8 +4618,8 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;kd&quot;,
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;https://api.kdapi.info/api.php/provide/vod/at/xml/&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
         {
@@ -4659,8 +4659,8 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;kulunli&quot;,
+      &quot;group_by&quot;: &quot;name&quot;,
+      &quot;value&quot;: &quot;酷伦理&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
         {
@@ -4741,47 +4741,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;http://jcspcj8.com/api?ac=videolist&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;jcspcj8.com&quot;,
-          &quot;original_name&quot;: &quot;成人02&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;5cb36e6ed96234b2c677b343638e1e7baaa040a0e24d1b186fd41befbd4da11f&quot;,
-          &quot;key&quot;: &quot;wang__jcspcj8.com__5cb36e6ed962&quot;,
-          &quot;name&quot;: &quot;成人02 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://jcspcj8.com/api?ac=videolist&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;jcspcj8.com&quot;,
-          &quot;original_name&quot;: &quot;成人04&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;0eead46d5ef2452b1372d599be0dd5370e61cd1d28ac9d1cf1f3a2301d1f04ef&quot;,
-          &quot;key&quot;: &quot;pray__jcspcj8.com__0eead46d5ef2&quot;,
-          &quot;name&quot;: &quot;成人04 [四源/API]&quot;,
-          &quot;api&quot;: &quot;http://jcspcj8.com/api?ac=videolist&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;name&quot;,
       &quot;value&quot;: &quot;成人02&quot;,
       &quot;different_jars&quot;: false,
@@ -4823,8 +4782,49 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;http://wmcj8.com/inc/sapi.php&quot;,
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;jcspcj8.com&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;jcspcj8.com&quot;,
+          &quot;original_name&quot;: &quot;成人02&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;5cb36e6ed96234b2c677b343638e1e7baaa040a0e24d1b186fd41befbd4da11f&quot;,
+          &quot;key&quot;: &quot;wang__jcspcj8.com__5cb36e6ed962&quot;,
+          &quot;name&quot;: &quot;成人02 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://jcspcj8.com/api?ac=videolist&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;jcspcj8.com&quot;,
+          &quot;original_name&quot;: &quot;成人04&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;0eead46d5ef2452b1372d599be0dd5370e61cd1d28ac9d1cf1f3a2301d1f04ef&quot;,
+          &quot;key&quot;: &quot;pray__jcspcj8.com__0eead46d5ef2&quot;,
+          &quot;name&quot;: &quot;成人04 [四源/API]&quot;,
+          &quot;api&quot;: &quot;http://jcspcj8.com/api?ac=videolist&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;wmcj8.com&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
         {
@@ -4946,64 +4946,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;name&quot;,
-      &quot;value&quot;: &quot;成人05&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;91md.me&quot;,
-          &quot;original_name&quot;: &quot;成人05&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;9d293b06ae40edc1f69471d41a347aeb5f286ab114f66d902d0a5e12163714c0&quot;,
-          &quot;key&quot;: &quot;wang__91md.me__9d293b06ae40&quot;,
-          &quot;name&quot;: &quot;成人05 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://91md.me/api.php/provide/vod/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;wmcj8.com&quot;,
-          &quot;original_name&quot;: &quot;成人05&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;277cfb504e3d85159b54b74afed54a3559c2be7b1afedca5748f7ffdb06493b3&quot;,
-          &quot;key&quot;: &quot;qist__wmcj8.com__277cfb504e3d&quot;,
-          &quot;name&quot;: &quot;成人05 [三源/API]&quot;,
-          &quot;api&quot;: &quot;http://wmcj8.com/inc/sapi.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;bttcj.com&quot;,
-          &quot;original_name&quot;: &quot;成人05&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;61fcbb42791bd65c19db4ef7b3ef18746579ed57861c265ad89e1d0ac596b4a2&quot;,
-          &quot;key&quot;: &quot;pray__bttcj.com__61fcbb42791b&quot;,
-          &quot;name&quot;: &quot;成人05 [四源/API]&quot;,
-          &quot;api&quot;: &quot;http://bttcj.com/inc/sapi.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;api&quot;,
       &quot;value&quot;: &quot;http://91md.me/api.php/provide/vod/&quot;,
       &quot;different_jars&quot;: false,
@@ -5063,6 +5005,64 @@
     },
     {
       &quot;group_by&quot;: &quot;name&quot;,
+      &quot;value&quot;: &quot;成人05&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;91md.me&quot;,
+          &quot;original_name&quot;: &quot;成人05&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;9d293b06ae40edc1f69471d41a347aeb5f286ab114f66d902d0a5e12163714c0&quot;,
+          &quot;key&quot;: &quot;wang__91md.me__9d293b06ae40&quot;,
+          &quot;name&quot;: &quot;成人05 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://91md.me/api.php/provide/vod/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;qist&quot;,
+          &quot;source_label&quot;: &quot;三源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;wmcj8.com&quot;,
+          &quot;original_name&quot;: &quot;成人05&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;277cfb504e3d85159b54b74afed54a3559c2be7b1afedca5748f7ffdb06493b3&quot;,
+          &quot;key&quot;: &quot;qist__wmcj8.com__277cfb504e3d&quot;,
+          &quot;name&quot;: &quot;成人05 [三源/API]&quot;,
+          &quot;api&quot;: &quot;http://wmcj8.com/inc/sapi.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;bttcj.com&quot;,
+          &quot;original_name&quot;: &quot;成人05&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;61fcbb42791bd65c19db4ef7b3ef18746579ed57861c265ad89e1d0ac596b4a2&quot;,
+          &quot;key&quot;: &quot;pray__bttcj.com__61fcbb42791b&quot;,
+          &quot;name&quot;: &quot;成人05 [四源/API]&quot;,
+          &quot;api&quot;: &quot;http://bttcj.com/inc/sapi.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;name&quot;,
       &quot;value&quot;: &quot;成人06&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
@@ -5097,6 +5097,47 @@
           &quot;key&quot;: &quot;qist__apilj.com__e2475fbaf8a5&quot;,
           &quot;name&quot;: &quot;成人06 [三源/API]&quot;,
           &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;cjmygzy.com&quot;,
+          &quot;original_name&quot;: &quot;成人06&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;c5f075ede4fe50cf0bb73f5ad5c254230b0bf5e4f6153fc3d2c991b736a381f4&quot;,
+          &quot;key&quot;: &quot;pray__cjmygzy.com__c5f075ede4fe&quot;,
+          &quot;name&quot;: &quot;成人06 [四源/API]&quot;,
+          &quot;api&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;cjmygzy.com&quot;,
+          &quot;original_name&quot;: &quot;成人07&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;ea120c8d358872d8d1a0487cd7994b8d28e786944d6b48b78af61d8ab609f286&quot;,
+          &quot;key&quot;: &quot;wang__cjmygzy.com__ea120c8d3588&quot;,
+          &quot;name&quot;: &quot;成人07 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -5179,48 +5220,7 @@
     },
     {
       &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;cjmygzy.com&quot;,
-          &quot;original_name&quot;: &quot;成人07&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;ea120c8d358872d8d1a0487cd7994b8d28e786944d6b48b78af61d8ab609f286&quot;,
-          &quot;key&quot;: &quot;wang__cjmygzy.com__ea120c8d3588&quot;,
-          &quot;name&quot;: &quot;成人07 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;cjmygzy.com&quot;,
-          &quot;original_name&quot;: &quot;成人06&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;c5f075ede4fe50cf0bb73f5ad5c254230b0bf5e4f6153fc3d2c991b736a381f4&quot;,
-          &quot;key&quot;: &quot;pray__cjmygzy.com__c5f075ede4fe&quot;,
-          &quot;name&quot;: &quot;成人06 [四源/API]&quot;,
-          &quot;api&quot;: &quot;http://cjmygzy.com/inc/sapi.php?ac=videolist&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;bttcj.com&quot;,
+      &quot;value&quot;: &quot;http://bttcj.com/inc/sapi.php&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
         {
@@ -5301,64 +5301,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;apilj.com&quot;,
-          &quot;original_name&quot;: &quot;成人09&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;3848ccdb040fe1a0a9550e463d5212e4967976a25688c53b8fd588f19596e571&quot;,
-          &quot;key&quot;: &quot;wang__apilj.com__3848ccdb040f&quot;,
-          &quot;name&quot;: &quot;成人09 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;apilj.com&quot;,
-          &quot;original_name&quot;: &quot;成人06&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;e2475fbaf8a564854b0aaba81f5949f8dc25d93f5ddecb8f0e4df5bf56e10fe2&quot;,
-          &quot;key&quot;: &quot;qist__apilj.com__e2475fbaf8a5&quot;,
-          &quot;name&quot;: &quot;成人06 [三源/API]&quot;,
-          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;apilj.com&quot;,
-          &quot;original_name&quot;: &quot;成人01&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;ee5337a851c332ab36c85d800bf8e4cf13531b1d5b50d50df2ef537eb5e65514&quot;,
-          &quot;key&quot;: &quot;pray__apilj.com__ee5337a851c3&quot;,
-          &quot;name&quot;: &quot;成人01 [四源/API]&quot;,
-          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;name&quot;,
       &quot;value&quot;: &quot;成人09&quot;,
       &quot;different_jars&quot;: false,
@@ -5417,8 +5359,66 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;dadiapi.com&quot;,
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;apilj.com&quot;,
+          &quot;original_name&quot;: &quot;成人09&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;3848ccdb040fe1a0a9550e463d5212e4967976a25688c53b8fd588f19596e571&quot;,
+          &quot;key&quot;: &quot;wang__apilj.com__3848ccdb040f&quot;,
+          &quot;name&quot;: &quot;成人09 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;qist&quot;,
+          &quot;source_label&quot;: &quot;三源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;apilj.com&quot;,
+          &quot;original_name&quot;: &quot;成人06&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;e2475fbaf8a564854b0aaba81f5949f8dc25d93f5ddecb8f0e4df5bf56e10fe2&quot;,
+          &quot;key&quot;: &quot;qist__apilj.com__e2475fbaf8a5&quot;,
+          &quot;name&quot;: &quot;成人06 [三源/API]&quot;,
+          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;apilj.com&quot;,
+          &quot;original_name&quot;: &quot;成人01&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;ee5337a851c332ab36c85d800bf8e4cf13531b1d5b50d50df2ef537eb5e65514&quot;,
+          &quot;key&quot;: &quot;pray__apilj.com__ee5337a851c3&quot;,
+          &quot;name&quot;: &quot;成人01 [四源/API]&quot;,
+          &quot;api&quot;: &quot;http://apilj.com/api.php/provide/vod/at/json/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;http://dadiapi.com/api.php&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
         {
@@ -5902,47 +5902,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;name&quot;,
-      &quot;value&quot;: &quot;成人18&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;ggmmzy.com&quot;,
-          &quot;original_name&quot;: &quot;成人18&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;d73cdaab140de291a20867a615b3b59d570a936b3ece697f9fa16570e93f060c&quot;,
-          &quot;key&quot;: &quot;wang__ggmmzy.com__d73cdaab140d&quot;,
-          &quot;name&quot;: &quot;成人18 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://www.ggmmzy.com:9999/inc/xml&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;caiji.huakuiapi.com&quot;,
-          &quot;original_name&quot;: &quot;成人18&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;c459aae6a4cb6360f0c3d4a586cb1f26a93df03148bcd62eacee71706e6f5835&quot;,
-          &quot;key&quot;: &quot;pray__caiji.huakuiapi.com__c459aae6a4cb&quot;,
-          &quot;name&quot;: &quot;成人18 [四源/API]&quot;,
-          &quot;api&quot;: &quot;https://caiji.huakuiapi.com/inc/apijson_vod.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;key&quot;,
       &quot;value&quot;: &quot;ggmmzy.com&quot;,
       &quot;different_jars&quot;: false,
@@ -5978,6 +5937,47 @@
           &quot;key&quot;: &quot;pray__ggmmzy.com__45763d7f5726&quot;,
           &quot;name&quot;: &quot;成人11 [四源/API]&quot;,
           &quot;api&quot;: &quot;http://www.ggmmzy.com:9999/inc/xml&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;name&quot;,
+      &quot;value&quot;: &quot;成人18&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;ggmmzy.com&quot;,
+          &quot;original_name&quot;: &quot;成人18&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;d73cdaab140de291a20867a615b3b59d570a936b3ece697f9fa16570e93f060c&quot;,
+          &quot;key&quot;: &quot;wang__ggmmzy.com__d73cdaab140d&quot;,
+          &quot;name&quot;: &quot;成人18 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://www.ggmmzy.com:9999/inc/xml&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;caiji.huakuiapi.com&quot;,
+          &quot;original_name&quot;: &quot;成人18&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;c459aae6a4cb6360f0c3d4a586cb1f26a93df03148bcd62eacee71706e6f5835&quot;,
+          &quot;key&quot;: &quot;pray__caiji.huakuiapi.com__c459aae6a4cb&quot;,
+          &quot;name&quot;: &quot;成人18 [四源/API]&quot;,
+          &quot;api&quot;: &quot;https://caiji.huakuiapi.com/inc/apijson_vod.php&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         }
@@ -6414,47 +6414,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;http://www.feifei67.com/api.php/provide/vod/&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;feifei67.com&quot;,
-          &quot;original_name&quot;: &quot;成人26&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;df00a9c52b3b76a5e2cd49186e80048f156e0442e6397822e4bfdee15677f96d&quot;,
-          &quot;key&quot;: &quot;wang__feifei67.com__df00a9c52b3b&quot;,
-          &quot;name&quot;: &quot;成人26 [二源/API]&quot;,
-          &quot;api&quot;: &quot;http://www.feifei67.com/api.php/provide/vod/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;feifei67.com&quot;,
-          &quot;original_name&quot;: &quot;成人08&quot;,
-          &quot;type&quot;: 1,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;80121672fffb3d27c4ce874ba80b265116ee172203b3512a68858406bc1f2583&quot;,
-          &quot;key&quot;: &quot;pray__feifei67.com__80121672fffb&quot;,
-          &quot;name&quot;: &quot;成人08 [四源/API]&quot;,
-          &quot;api&quot;: &quot;http://www.feifei67.com/api.php/provide/vod/&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;name&quot;,
       &quot;value&quot;: &quot;成人26&quot;,
       &quot;different_jars&quot;: false,
@@ -6507,6 +6466,47 @@
           &quot;key&quot;: &quot;pray__lbapi9.com__2cdfa2cb3ee4&quot;,
           &quot;name&quot;: &quot;成人26 [四源/API]&quot;,
           &quot;api&quot;: &quot;https://lbapi9.com/api.php/provide/vod/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;feifei67.com&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;feifei67.com&quot;,
+          &quot;original_name&quot;: &quot;成人26&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;df00a9c52b3b76a5e2cd49186e80048f156e0442e6397822e4bfdee15677f96d&quot;,
+          &quot;key&quot;: &quot;wang__feifei67.com__df00a9c52b3b&quot;,
+          &quot;name&quot;: &quot;成人26 [二源/API]&quot;,
+          &quot;api&quot;: &quot;http://www.feifei67.com/api.php/provide/vod/&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;feifei67.com&quot;,
+          &quot;original_name&quot;: &quot;成人08&quot;,
+          &quot;type&quot;: 1,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;80121672fffb3d27c4ce874ba80b265116ee172203b3512a68858406bc1f2583&quot;,
+          &quot;key&quot;: &quot;pray__feifei67.com__80121672fffb&quot;,
+          &quot;name&quot;: &quot;成人08 [四源/API]&quot;,
+          &quot;api&quot;: &quot;http://www.feifei67.com/api.php/provide/vod/&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         }
@@ -6752,6 +6752,47 @@
       ]
     },
     {
+      &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
+      &quot;different_jars&quot;: false,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;afasu.com&quot;,
+          &quot;original_name&quot;: &quot;成人37&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;748518ff81335d8f48a3c7b2207b3942a992a8bb8d2bca4fc44a8dcbd6e83d7b&quot;,
+          &quot;key&quot;: &quot;wang__afasu.com__748518ff8133&quot;,
+          &quot;name&quot;: &quot;成人37 [二源/API]&quot;,
+          &quot;api&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;afasu.com&quot;,
+          &quot;original_name&quot;: &quot;成人22&quot;,
+          &quot;type&quot;: 0,
+          &quot;engine&quot;: &quot;API&quot;,
+          &quot;jar&quot;: null,
+          &quot;behavior_sha256&quot;: &quot;fdab9da57169a4f404ca61d53482ef336dcfab27f506553faeb3fe216cc2eae1&quot;,
+          &quot;key&quot;: &quot;pray__afasu.com__fdab9da57169&quot;,
+          &quot;name&quot;: &quot;成人22 [四源/API]&quot;,
+          &quot;api&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
       &quot;group_by&quot;: &quot;key&quot;,
       &quot;value&quot;: &quot;afasu.com&quot;,
       &quot;different_jars&quot;: false,
@@ -6787,47 +6828,6 @@
           &quot;key&quot;: &quot;qist__afasu.com__3e4a4b35670b&quot;,
           &quot;name&quot;: &quot;成人25 [三源/API]&quot;,
           &quot;api&quot;: &quot;http://www.afasu.com/api/xml.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;afasu.com&quot;,
-          &quot;original_name&quot;: &quot;成人22&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;fdab9da57169a4f404ca61d53482ef336dcfab27f506553faeb3fe216cc2eae1&quot;,
-          &quot;key&quot;: &quot;pray__afasu.com__fdab9da57169&quot;,
-          &quot;name&quot;: &quot;成人22 [四源/API]&quot;,
-          &quot;api&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;afasu.com&quot;,
-          &quot;original_name&quot;: &quot;成人37&quot;,
-          &quot;type&quot;: 0,
-          &quot;engine&quot;: &quot;API&quot;,
-          &quot;jar&quot;: null,
-          &quot;behavior_sha256&quot;: &quot;748518ff81335d8f48a3c7b2207b3942a992a8bb8d2bca4fc44a8dcbd6e83d7b&quot;,
-          &quot;key&quot;: &quot;wang__afasu.com__748518ff8133&quot;,
-          &quot;name&quot;: &quot;成人37 [二源/API]&quot;,
-          &quot;api&quot;: &quot;https://www.afasu.com/api/xml.php&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -7096,8 +7096,8 @@
           &quot;original_name&quot;: &quot;泥巴&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;39d3352a0d4e125cdf3a0782ed89c14bd426fa80e845615e4635f25055178f1d&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;25e9bf972165ab8d46f3485bb40e5f4e4eaca45d0870311cc0b568aeb964d872&quot;,
           &quot;key&quot;: &quot;qist__泥巴__39d3352a0d4e&quot;,
           &quot;name&quot;: &quot;泥巴 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_NiNi&quot;,
@@ -7154,8 +7154,8 @@
           &quot;original_name&quot;: &quot;玩偶&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;53e60ce1ad913dacf6788139498303d63bcaa6f129befa96cbb3c504619c6dcc&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;b6827244e8a6c159ded909ecfe418b0fd18be0082983f517559ce5b226dd7457&quot;,
           &quot;key&quot;: &quot;qist__玩偶__53e60ce1ad91&quot;,
           &quot;name&quot;: &quot;玩偶 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Doll&quot;,
@@ -7212,8 +7212,8 @@
           &quot;original_name&quot;: &quot;Jable&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;47b8851cea6ad4ea1e8d4181c9df354c3c9ffae8e8f138d9935ec4ba3b8ed759&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;c2cf6f7a342a7c1326a8a83fb6e3d3e443972b2c3b37e82f72e501e4934dc039&quot;,
           &quot;key&quot;: &quot;qist__Jable__47b8851cea6a&quot;,
           &quot;name&quot;: &quot;Jable [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Jable&quot;,
@@ -7234,64 +7234,6 @@
           &quot;key&quot;: &quot;pray__Jable__aeedbafa4edc&quot;,
           &quot;name&quot;: &quot;Jable [四源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Jable&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;csp_Miss&quot;,
-      &quot;different_jars&quot;: true,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;MissAV&quot;,
-          &quot;original_name&quot;: &quot;MissAV&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8&quot;,
-          &quot;behavior_sha256&quot;: &quot;f387c8b43097ff161bf40bced4bf0347c910b10062f00fe7de7d929f3295f695&quot;,
-          &quot;key&quot;: &quot;wang__MissAV__f387c8b43097&quot;,
-          &quot;name&quot;: &quot;MissAV [二源/CSP]&quot;,
-          &quot;api&quot;: &quot;csp_Miss&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;MissAV&quot;,
-          &quot;original_name&quot;: &quot;MissAV&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;9e8176c1f5f0e3982b5d58330d87c1eb006c945dd374ad036e286eb054f14c27&quot;,
-          &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
-          &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
-          &quot;api&quot;: &quot;csp_Miss&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;MissAV&quot;,
-          &quot;original_name&quot;: &quot;MissAV&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a&quot;,
-          &quot;behavior_sha256&quot;: &quot;476573929f73f6a8f873c364647ecc0692013d1d13a75374577a5d763c068fd4&quot;,
-          &quot;key&quot;: &quot;pray__MissAV__476573929f73&quot;,
-          &quot;name&quot;: &quot;MissAV [四源/CSP]&quot;,
-          &quot;api&quot;: &quot;csp_Miss&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         }
@@ -7328,8 +7270,8 @@
           &quot;original_name&quot;: &quot;MissAV&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;9e8176c1f5f0e3982b5d58330d87c1eb006c945dd374ad036e286eb054f14c27&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;1ce6e4f0b44022ecb89577b2713d418bfe9a133e577089f93ef3952f7be913c6&quot;,
           &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
           &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Miss&quot;,
@@ -7345,11 +7287,11 @@
           &quot;original_name&quot;: &quot;Missav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;631a465d1f6e9d367126f26f4e823f8e24c8d44ce8d1501af2d5064130160604&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;d0b4ca3d6db35efc041f40fb24c0fe267d6a281cc0b5bd18c0e5008450a1a934&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_Missav__631a465d1f6e&quot;,
           &quot;name&quot;: &quot;Missav [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/Missav.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -7391,6 +7333,64 @@
     },
     {
       &quot;group_by&quot;: &quot;api&quot;,
+      &quot;value&quot;: &quot;csp_Miss&quot;,
+      &quot;different_jars&quot;: true,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;MissAV&quot;,
+          &quot;original_name&quot;: &quot;MissAV&quot;,
+          &quot;type&quot;: 3,
+          &quot;engine&quot;: &quot;CSP&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8&quot;,
+          &quot;behavior_sha256&quot;: &quot;f387c8b43097ff161bf40bced4bf0347c910b10062f00fe7de7d929f3295f695&quot;,
+          &quot;key&quot;: &quot;wang__MissAV__f387c8b43097&quot;,
+          &quot;name&quot;: &quot;MissAV [二源/CSP]&quot;,
+          &quot;api&quot;: &quot;csp_Miss&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;qist&quot;,
+          &quot;source_label&quot;: &quot;三源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;MissAV&quot;,
+          &quot;original_name&quot;: &quot;MissAV&quot;,
+          &quot;type&quot;: 3,
+          &quot;engine&quot;: &quot;CSP&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;1ce6e4f0b44022ecb89577b2713d418bfe9a133e577089f93ef3952f7be913c6&quot;,
+          &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
+          &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
+          &quot;api&quot;: &quot;csp_Miss&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;MissAV&quot;,
+          &quot;original_name&quot;: &quot;MissAV&quot;,
+          &quot;type&quot;: 3,
+          &quot;engine&quot;: &quot;CSP&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a&quot;,
+          &quot;behavior_sha256&quot;: &quot;476573929f73f6a8f873c364647ecc0692013d1d13a75374577a5d763c068fd4&quot;,
+          &quot;key&quot;: &quot;pray__MissAV__476573929f73&quot;,
+          &quot;name&quot;: &quot;MissAV [四源/CSP]&quot;,
+          &quot;api&quot;: &quot;csp_Miss&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;api&quot;,
       &quot;value&quot;: &quot;csp_Hanime&quot;,
       &quot;different_jars&quot;: true,
       &quot;sites&quot;: [
@@ -7420,8 +7420,8 @@
           &quot;original_name&quot;: &quot;Hanime&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8d61ada770d98850f3fe0fe8a898ed978641025f18b71e3db2a23559b4b95e5b&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;2bcd68a9c4fb92ddb595bb5a5199c96a272f7bd8a30513f50c0794d5fccbaa54&quot;,
           &quot;key&quot;: &quot;qist__Hanime__8d61ada770d9&quot;,
           &quot;name&quot;: &quot;Hanime [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Hanime&quot;,
@@ -7577,8 +7577,8 @@
           &quot;original_name&quot;: &quot;推送&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ae3a1148626f0853a60cd2ab3ce632efba964acf69073fa87a029bba75cdc6b8&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;92a0a18645b9e161adb2e7f0903098bfea425996b03c378bd4ea3262dc65a2df&quot;,
           &quot;key&quot;: &quot;qist__push_agent__ae3a1148626f&quot;,
           &quot;name&quot;: &quot;推送 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_Push&quot;,
@@ -7601,6 +7601,47 @@
           &quot;api&quot;: &quot;csp_Push&quot;,
           &quot;status&quot;: &quot;tool_hidden&quot;,
           &quot;tool_reason&quot;: &quot;推送入口&quot;
+        }
+      ]
+    },
+    {
+      &quot;group_by&quot;: &quot;key&quot;,
+      &quot;value&quot;: &quot;drpy_js_猫了个咪&quot;,
+      &quot;different_jars&quot;: true,
+      &quot;sites&quot;: [
+        {
+          &quot;source_id&quot;: &quot;wang&quot;,
+          &quot;source_label&quot;: &quot;二源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;drpy_js_猫了个咪&quot;,
+          &quot;original_name&quot;: &quot;猫了个咪&quot;,
+          &quot;type&quot;: 3,
+          &quot;engine&quot;: &quot;JS&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8&quot;,
+          &quot;behavior_sha256&quot;: &quot;a0657bcb2e7aa0b81bb7c970ef8170dd6c7dde39eff9bf668049f08d5f7b2350&quot;,
+          &quot;key&quot;: &quot;wang__drpy_js_猫了个咪__a0657bcb2e7a&quot;,
+          &quot;name&quot;: &quot;猫了个咪 [二源/JS]&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/lib/drpy2.min.js&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
+        },
+        {
+          &quot;source_id&quot;: &quot;pray&quot;,
+          &quot;source_label&quot;: &quot;四源&quot;,
+          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
+          &quot;original_key&quot;: &quot;drpy_js_猫了个咪&quot;,
+          &quot;original_name&quot;: &quot;猫了个咪&quot;,
+          &quot;type&quot;: 3,
+          &quot;engine&quot;: &quot;JS&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a&quot;,
+          &quot;behavior_sha256&quot;: &quot;0056fefa277d47b54ada59db467f199d9da56760c57f37b40997da9d3bb981d6&quot;,
+          &quot;key&quot;: &quot;pray__drpy_js_猫了个咪__0056fefa277d&quot;,
+          &quot;name&quot;: &quot;猫了个咪 [四源/JS]&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/lib/drpy2.min.js&quot;,
+          &quot;status&quot;: &quot;retained&quot;,
+          &quot;tool_reason&quot;: null
         }
       ]
     },
@@ -7657,47 +7698,6 @@
           &quot;key&quot;: &quot;wang__drpy_js_18av__5624290eb427&quot;,
           &quot;name&quot;: &quot;18av [二源/JS]&quot;,
           &quot;api&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
-      &quot;group_by&quot;: &quot;key&quot;,
-      &quot;value&quot;: &quot;drpy_js_猫了个咪&quot;,
-      &quot;different_jars&quot;: true,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;wang&quot;,
-          &quot;source_label&quot;: &quot;二源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_猫了个咪&quot;,
-          &quot;original_name&quot;: &quot;猫了个咪&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8&quot;,
-          &quot;behavior_sha256&quot;: &quot;a0657bcb2e7aa0b81bb7c970ef8170dd6c7dde39eff9bf668049f08d5f7b2350&quot;,
-          &quot;key&quot;: &quot;wang__drpy_js_猫了个咪__a0657bcb2e7a&quot;,
-          &quot;name&quot;: &quot;猫了个咪 [二源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;pray&quot;,
-          &quot;source_label&quot;: &quot;四源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_猫了个咪&quot;,
-          &quot;original_name&quot;: &quot;猫了个咪&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a&quot;,
-          &quot;behavior_sha256&quot;: &quot;0056fefa277d47b54ada59db467f199d9da56760c57f37b40997da9d3bb981d6&quot;,
-          &quot;key&quot;: &quot;pray__drpy_js_猫了个咪__0056fefa277d&quot;,
-          &quot;name&quot;: &quot;猫了个咪 [四源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/prayby/TVbox/master/lib/drpy2.min.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         }
@@ -7868,7 +7868,7 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;name&quot;,
+      &quot;group_by&quot;: &quot;key&quot;,
       &quot;value&quot;: &quot;非凡&quot;,
       &quot;different_jars&quot;: false,
       &quot;sites&quot;: [
@@ -8045,8 +8045,8 @@
           &quot;original_name&quot;: &quot;PikPak&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;b1ab6af12f22e579f64a042c37da208014cc8df2046f44126c81e7b6fce36733&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;0a40bf7f1ef67c4c152653288ed8cc82f5bc3e81daf5a0350e4ab97230e6b218&quot;,
           &quot;key&quot;: &quot;qist__PikPakShare__b1ab6af12f22&quot;,
           &quot;name&quot;: &quot;PikPak [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_PikPakShare&quot;,
@@ -8062,8 +8062,8 @@
           &quot;original_name&quot;: &quot;PikPak1&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;6faae478d9e2b937472d6e8390308518cc9a03305331c3cc3d44cabe446cac59&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;a492895a13f346b8323d93e7cd0fc79cc39386aece2f05b1f65612da7269b8f2&quot;,
           &quot;key&quot;: &quot;qist__PikPakShare1__6faae478d9e2&quot;,
           &quot;name&quot;: &quot;PikPak1 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_PikPakShare&quot;,
@@ -8079,8 +8079,8 @@
           &quot;original_name&quot;: &quot;PikPak18&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;CSP&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;28fce42c2c079666edd4b3c95f6f99fc5fd7028ab6d2f3e16e1fa509781a74d3&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;4c0f132d8892d8788a26a54274be3f487b59d0c0f5026347cc1532d2d7c5fe5f&quot;,
           &quot;key&quot;: &quot;qist__PikPakShare18__28fce42c2c07&quot;,
           &quot;name&quot;: &quot;PikPak18 [三源/CSP]&quot;,
           &quot;api&quot;: &quot;csp_PikPakShare&quot;,
@@ -8103,8 +8103,8 @@
           &quot;original_name&quot;: &quot;搜索&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;d512884c6a507c310022419e523670390532cc23c4f0a577eebfada42e3db398&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;dfeafa4e6d501bc6d34c3b259c86bf8158ecd4263c3684f1148a11155c4e4c0d&quot;,
           &quot;key&quot;: &quot;qist__lf_js_search__d512884c6a50&quot;,
           &quot;name&quot;: &quot;搜索 [三源/JS]&quot;,
           &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/lf_search3_min.js&quot;,
@@ -8144,8 +8144,8 @@
           &quot;original_name&quot;: &quot;磁力&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;9f439ce71195c1e46279621861741d945b35f68f17538a494b2a80b0483fb60d&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;d72c83f87e081cd3aff55272a472fdb1e02ffc76584c8d2019e9c0b8136e455c&quot;,
           &quot;key&quot;: &quot;qist__lf_js_p2p__9f439ce71195&quot;,
           &quot;name&quot;: &quot;磁力 [三源/JS]&quot;,
           &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/lf_p2p2_min.js&quot;,
@@ -8185,8 +8185,8 @@
           &quot;original_name&quot;: &quot;直播&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;8d4b357b44007b1f22f1f04f0869f7422857d08df95ac9b7b574b4bfdd80d049&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;0698476f2037883469abc275d7ce9aa44e8b555647350263d1d9ecc4eba5c5ec&quot;,
           &quot;key&quot;: &quot;qist__lf_js_lf_live__8d4b357b4400&quot;,
           &quot;name&quot;: &quot;直播 [三源/JS]&quot;,
           &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/lf_live_min.js&quot;,
@@ -8213,81 +8213,6 @@
       ]
     },
     {
-      &quot;group_by&quot;: &quot;api&quot;,
-      &quot;value&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
-      &quot;different_jars&quot;: false,
-      &quot;sites&quot;: [
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_ss直播&quot;,
-          &quot;original_name&quot;: &quot;ss直播&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;7dadaed04e3fae16f5f29010493f2f7af8ef8960c28a49a956e5242d9229091b&quot;,
-          &quot;key&quot;: &quot;qist__drpy_js_ss直播__7dadaed04e3f&quot;,
-          &quot;name&quot;: &quot;ss直播 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_Missav&quot;,
-          &quot;original_name&quot;: &quot;Missav&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;631a465d1f6e9d367126f26f4e823f8e24c8d44ce8d1501af2d5064130160604&quot;,
-          &quot;key&quot;: &quot;qist__drpy_js_Missav__631a465d1f6e&quot;,
-          &quot;name&quot;: &quot;Missav [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_玩偶姐姐&quot;,
-          &quot;original_name&quot;: &quot;玩偶姐姐&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ef3169635d957ac47c189426ecf6d04134582832b630eaf517b278164c82fbb7&quot;,
-          &quot;key&quot;: &quot;qist__drpy_js_玩偶姐姐__ef3169635d95&quot;,
-          &quot;name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        },
-        {
-          &quot;source_id&quot;: &quot;qist&quot;,
-          &quot;source_label&quot;: &quot;三源&quot;,
-          &quot;requested_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;used_url&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/9918.json&quot;,
-          &quot;original_key&quot;: &quot;drpy_js_朱古力&quot;,
-          &quot;original_name&quot;: &quot;朱古力&quot;,
-          &quot;type&quot;: 3,
-          &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;2e6e19edb2208a7b866010dea08b5feb0d8bfd1e35a888ca203ad8b587b90054&quot;,
-          &quot;key&quot;: &quot;qist__drpy_js_朱古力__2e6e19edb220&quot;,
-          &quot;name&quot;: &quot;朱古力 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
-          &quot;status&quot;: &quot;retained&quot;,
-          &quot;tool_reason&quot;: null
-        }
-      ]
-    },
-    {
       &quot;group_by&quot;: &quot;key&quot;,
       &quot;value&quot;: &quot;drpy_js_missav&quot;,
       &quot;different_jars&quot;: true,
@@ -8301,11 +8226,11 @@
           &quot;original_name&quot;: &quot;Missav&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;631a465d1f6e9d367126f26f4e823f8e24c8d44ce8d1501af2d5064130160604&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;d0b4ca3d6db35efc041f40fb24c0fe267d6a281cc0b5bd18c0e5008450a1a934&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_Missav__631a465d1f6e&quot;,
           &quot;name&quot;: &quot;Missav [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/Missav.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -8342,11 +8267,11 @@
           &quot;original_name&quot;: &quot;玩偶姐姐&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;ef3169635d957ac47c189426ecf6d04134582832b630eaf517b278164c82fbb7&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;e57eb04fd9d9908179403abef75313b3bd84485cdad0ac39c2370f24ad2fab4f&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_玩偶姐姐__ef3169635d95&quot;,
           &quot;name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -8383,11 +8308,11 @@
           &quot;original_name&quot;: &quot;朱古力&quot;,
           &quot;type&quot;: 3,
           &quot;engine&quot;: &quot;JS&quot;,
-          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_upgraded.jar;md5;e58c3a2975d24db4978065ab895cf297&quot;,
-          &quot;behavior_sha256&quot;: &quot;2e6e19edb2208a7b866010dea08b5feb0d8bfd1e35a888ca203ad8b587b90054&quot;,
+          &quot;jar&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2&quot;,
+          &quot;behavior_sha256&quot;: &quot;4ba71412a13ee304d9261a2dc778a2c32f11d2bae90997aab443b856c4208fb5&quot;,
           &quot;key&quot;: &quot;qist__drpy_js_朱古力__2e6e19edb220&quot;,
           &quot;name&quot;: &quot;朱古力 [三源/JS]&quot;,
-          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/lib/drpy2.min.js&quot;,
+          &quot;api&quot;: &quot;https://raw.githubusercontent.com/qist/tvbox/master/js/朱古力.js&quot;,
           &quot;status&quot;: &quot;retained&quot;,
           &quot;tool_reason&quot;: null
         },
@@ -8629,16 +8554,384 @@
     &quot;removed&quot;: [],
     &quot;updated&quot;: [
       {
-        &quot;key&quot;: &quot;clun__py_porn__6f3d3775f97d&quot;,
-        &quot;name&quot;: &quot;肉视频[py] [一源/Python]&quot;,
+        &quot;key&quot;: &quot;qist__Youtube__309106b36449&quot;,
+        &quot;name&quot;: &quot;Youtube [三源/CSP]&quot;,
         &quot;type&quot;: 3,
-        &quot;source_id&quot;: &quot;clun&quot;,
-        &quot;previous_name&quot;: &quot;肉视频[py] [一源/Python]&quot;,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Youtube [三源/CSP]&quot;,
         &quot;changed_fields&quot;: [
-          &quot;api&quot;
+          &quot;jar&quot;
         ],
-        &quot;previous_position&quot;: 59,
-        &quot;position&quot;: 59
+        &quot;previous_position&quot;: 209,
+        &quot;position&quot;: 209
+      },
+      {
+        &quot;key&quot;: &quot;qist__配置中心__4b8496b50952&quot;,
+        &quot;name&quot;: &quot;配置中心 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;配置中心 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 210,
+        &quot;position&quot;: 210
+      },
+      {
+        &quot;key&quot;: &quot;qist__PushShare__69847b21c0a3&quot;,
+        &quot;name&quot;: &quot;资源分享 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;资源分享 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 211,
+        &quot;position&quot;: 211
+      },
+      {
+        &quot;key&quot;: &quot;qist__PikPakShare__b1ab6af12f22&quot;,
+        &quot;name&quot;: &quot;PikPak [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;PikPak [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 212,
+        &quot;position&quot;: 212
+      },
+      {
+        &quot;key&quot;: &quot;qist__PikPakShare1__6faae478d9e2&quot;,
+        &quot;name&quot;: &quot;PikPak1 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;PikPak1 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 213,
+        &quot;position&quot;: 213
+      },
+      {
+        &quot;key&quot;: &quot;qist__PikPakShare18__28fce42c2c07&quot;,
+        &quot;name&quot;: &quot;PikPak18 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;PikPak18 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 214,
+        &quot;position&quot;: 214
+      },
+      {
+        &quot;key&quot;: &quot;qist__SambaShare__2ec044c6abe5&quot;,
+        &quot;name&quot;: &quot;Samba分享 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Samba分享 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 215,
+        &quot;position&quot;: 215
+      },
+      {
+        &quot;key&quot;: &quot;qist__csp_BtSow__03b10f0a328e&quot;,
+        &quot;name&quot;: &quot;磁力秀 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;磁力秀 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 216,
+        &quot;position&quot;: 216
+      },
+      {
+        &quot;key&quot;: &quot;qist__csp_BtSearch__e8d7ad6e2298&quot;,
+        &quot;name&quot;: &quot;磁力搜 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;磁力搜 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 217,
+        &quot;position&quot;: 217
+      },
+      {
+        &quot;key&quot;: &quot;qist__csp_Netflav__8fdd2099aaf4&quot;,
+        &quot;name&quot;: &quot;Netflav [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Netflav [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 218,
+        &quot;position&quot;: 218
+      },
+      {
+        &quot;key&quot;: &quot;qist__SeHuaTang__4198a4d36c73&quot;,
+        &quot;name&quot;: &quot;色花糖 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;色花糖 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 219,
+        &quot;position&quot;: 219
+      },
+      {
+        &quot;key&quot;: &quot;qist__Xojav__20afb7a3ce0e&quot;,
+        &quot;name&quot;: &quot;XOJav [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;XOJav [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 220,
+        &quot;position&quot;: 220
+      },
+      {
+        &quot;key&quot;: &quot;qist__Cable__a5980ee2b6ed&quot;,
+        &quot;name&quot;: &quot;CableAV [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;CableAV [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 221,
+        &quot;position&quot;: 221
+      },
+      {
+        &quot;key&quot;: &quot;qist__AvTime__5b8978d643a4&quot;,
+        &quot;name&quot;: &quot;AvTime [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;AvTime [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 222,
+        &quot;position&quot;: 222
+      },
+      {
+        &quot;key&quot;: &quot;qist__Top888__df0f86c9e743&quot;,
+        &quot;name&quot;: &quot;Top888 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Top888 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 223,
+        &quot;position&quot;: 223
+      },
+      {
+        &quot;key&quot;: &quot;qist__csp_JavBus__08ee6201dfc8&quot;,
+        &quot;name&quot;: &quot;JavBus [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;JavBus [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 224,
+        &quot;position&quot;: 224
+      },
+      {
+        &quot;key&quot;: &quot;qist__csp_JavDb__585b3f96504d&quot;,
+        &quot;name&quot;: &quot;JavDb [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;JavDb [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 225,
+        &quot;position&quot;: 225
+      },
+      {
+        &quot;key&quot;: &quot;qist__泥巴__39d3352a0d4e&quot;,
+        &quot;name&quot;: &quot;泥巴 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;泥巴 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 226,
+        &quot;position&quot;: 226
+      },
+      {
+        &quot;key&quot;: &quot;qist__玩偶__53e60ce1ad91&quot;,
+        &quot;name&quot;: &quot;玩偶 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;玩偶 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 227,
+        &quot;position&quot;: 227
+      },
+      {
+        &quot;key&quot;: &quot;qist__18AV__c73762191b6f&quot;,
+        &quot;name&quot;: &quot;18AV [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;18AV [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 228,
+        &quot;position&quot;: 228
+      },
+      {
+        &quot;key&quot;: &quot;qist__Jable__47b8851cea6a&quot;,
+        &quot;name&quot;: &quot;Jable [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Jable [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 229,
+        &quot;position&quot;: 229
+      },
+      {
+        &quot;key&quot;: &quot;qist__MissAV__9e8176c1f5f0&quot;,
+        &quot;name&quot;: &quot;MissAV [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;MissAV [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 230,
+        &quot;position&quot;: 230
+      },
+      {
+        &quot;key&quot;: &quot;qist__Hanime__8d61ada770d9&quot;,
+        &quot;name&quot;: &quot;Hanime [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Hanime [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 231,
+        &quot;position&quot;: 231
+      },
+      {
+        &quot;key&quot;: &quot;qist__push_agent__ae3a1148626f&quot;,
+        &quot;name&quot;: &quot;推送 [三源/CSP]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;推送 [三源/CSP]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 232,
+        &quot;position&quot;: 232
+      },
+      {
+        &quot;key&quot;: &quot;qist__lf_js_search__d512884c6a50&quot;,
+        &quot;name&quot;: &quot;搜索 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;搜索 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 233,
+        &quot;position&quot;: 233
+      },
+      {
+        &quot;key&quot;: &quot;qist__lf_js_p2p__9f439ce71195&quot;,
+        &quot;name&quot;: &quot;磁力 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;磁力 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 234,
+        &quot;position&quot;: 234
+      },
+      {
+        &quot;key&quot;: &quot;qist__lf_js_lf_live__8d4b357b4400&quot;,
+        &quot;name&quot;: &quot;直播 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;直播 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 235,
+        &quot;position&quot;: 235
+      },
+      {
+        &quot;key&quot;: &quot;qist__drpy_js_ss直播__7dadaed04e3f&quot;,
+        &quot;name&quot;: &quot;ss直播 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;ss直播 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;api&quot;,
+          &quot;ext&quot;,
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 236,
+        &quot;position&quot;: 236
+      },
+      {
+        &quot;key&quot;: &quot;qist__drpy_js_Missav__631a465d1f6e&quot;,
+        &quot;name&quot;: &quot;Missav [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;Missav [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;api&quot;,
+          &quot;ext&quot;,
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 237,
+        &quot;position&quot;: 237
+      },
+      {
+        &quot;key&quot;: &quot;qist__drpy_js_玩偶姐姐__ef3169635d95&quot;,
+        &quot;name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;玩偶姐姐 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;api&quot;,
+          &quot;ext&quot;,
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 238,
+        &quot;position&quot;: 238
+      },
+      {
+        &quot;key&quot;: &quot;qist__drpy_js_朱古力__2e6e19edb220&quot;,
+        &quot;name&quot;: &quot;朱古力 [三源/JS]&quot;,
+        &quot;type&quot;: 3,
+        &quot;source_id&quot;: &quot;qist&quot;,
+        &quot;previous_name&quot;: &quot;朱古力 [三源/JS]&quot;,
+        &quot;changed_fields&quot;: [
+          &quot;api&quot;,
+          &quot;ext&quot;,
+          &quot;jar&quot;
+        ],
+        &quot;previous_position&quot;: 239,
+        &quot;position&quot;: 239
       }
     ]
   }
