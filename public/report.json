@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "generator_version": "1.1.0",
-  "version": "9b59b19694b07f2c8d61de2699ae7722b655980b11b46ed7252ac72b1bea9579",
+  "version": "b5d4adeb7bb2ee0d7fb3d6a379b82a5b5c005dd77fa0e7566e5bde8b6f2593ea",
   "commit": "74492bb8745702adb25f4113d4a81a69ccaf2795",
-  "generated_at": "2026-12-10T16:55:16+00:00",
-  "last_success_at": "2026-12-10T16:55:16+00:00",
+  "generated_at": "2026-12-12T16:57:35+00:00",
+  "last_success_at": "2026-12-12T16:57:35+00:00",
   "status": "success",
   "sources": [
     {
@@ -13,7 +13,7 @@
       "requested_url": "https://clun.top/fun.json",
       "used_url": "https://clun.top/fun.json",
       "fallback": false,
-      "fetched_at": "2026-12-10T16:55:16+00:00",
+      "fetched_at": "2026-12-12T16:57:35+00:00",
       "upstream_sites": 87,
       "status": "ok",
       "failure_reason": null,
@@ -22,7 +22,7 @@
         {
           "requested_url": "https://clun.top/fun.json",
           "used_url": "https://clun.top/fun.json",
-          "fetched_at": "2026-12-10T16:55:16+00:00",
+          "fetched_at": "2026-12-12T16:57:35+00:00",
           "sha256": "e0287b65ebc03945ef6a1b4672b76bfb1fefb189949714f646d71aad86caaa28",
           "encoding": "utf-8-sig",
           "upstream_sites": 87
@@ -36,7 +36,7 @@
       "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
       "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
       "fallback": false,
-      "fetched_at": "2026-12-10T16:55:16+00:00",
+      "fetched_at": "2026-12-12T16:57:35+00:00",
       "upstream_sites": 93,
       "status": "ok",
       "failure_reason": null,
@@ -45,7 +45,7 @@
         {
           "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "fetched_at": "2026-12-10T16:55:16+00:00",
+          "fetched_at": "2026-12-12T16:57:35+00:00",
           "sha256": "e6b762b519372114b5e8f55489a62d1550c5fa956f257ed47b9403fcd3797d77",
           "encoding": "utf-8-sig",
           "upstream_sites": 93
@@ -59,8 +59,8 @@
       "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
       "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
       "fallback": false,
-      "fetched_at": "2026-12-10T16:55:16+00:00",
-      "upstream_sites": 61,
+      "fetched_at": "2026-12-12T16:57:35+00:00",
+      "upstream_sites": 73,
       "status": "ok",
       "failure_reason": null,
       "attempts": [],
@@ -68,13 +68,13 @@
         {
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "fetched_at": "2026-12-10T16:55:16+00:00",
-          "sha256": "8ca17624a86ed16f6998a50c4678120b2f75feee362d0ebc964e86455d1868ca",
+          "fetched_at": "2026-12-12T16:57:35+00:00",
+          "sha256": "29d8ae4cbdc8606fc3aa80372b9585de979b8d8bbf8cc997defd5b1c64f4fde2",
           "encoding": "utf-8-sig",
-          "upstream_sites": 61
+          "upstream_sites": 73
         }
       ],
-      "sha256": "8ca17624a86ed16f6998a50c4678120b2f75feee362d0ebc964e86455d1868ca"
+      "sha256": "29d8ae4cbdc8606fc3aa80372b9585de979b8d8bbf8cc997defd5b1c64f4fde2"
     },
     {
       "source_id": "pray",
@@ -82,7 +82,7 @@
       "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
       "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
       "fallback": false,
-      "fetched_at": "2026-12-10T16:55:16+00:00",
+      "fetched_at": "2026-12-12T16:57:35+00:00",
       "upstream_sites": 61,
       "status": "ok",
       "failure_reason": null,
@@ -91,7 +91,7 @@
         {
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "fetched_at": "2026-12-10T16:55:16+00:00",
+          "fetched_at": "2026-12-12T16:57:35+00:00",
           "sha256": "f50b51771164cc9af4b1c8f43d13dad87aaa9c046080fc56eccaa1e3b6e9bca5",
           "encoding": "utf-8-sig",
           "upstream_sites": 61
@@ -101,13 +101,13 @@
     }
   ],
   "counts": {
-    "raw": 302,
+    "raw": 314,
     "removed": 1,
-    "retained": 301,
-    "content": 288,
+    "retained": 313,
+    "content": 300,
     "hidden_tools": 13,
-    "different_jar_variant_groups": 32,
-    "name_collision_groups": 47
+    "different_jar_variant_groups": 33,
+    "name_collision_groups": 49
   },
   "removed_duplicates": [
     {
@@ -128,6 +128,47 @@
     }
   ],
   "kept_variants": [
+    {
+      "group_by": "key",
+      "value": "美少女",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "美少女",
+          "original_name": "美少女",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "8bb6d3fe17330ee044aeb123f64420a108450fac64c76a18eabffcf98b0a595d",
+          "key": "clun__美少女__8bb6d3fe1733",
+          "name": "美少女 [一源/API]",
+          "api": "https://www.msnii.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "美少女",
+          "original_name": "少女 | 采集",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "1ab57e1099954965a022a325880e487ba13097c501c881a04251b0a495a2c979",
+          "key": "clun__美少女__1ab57e109995",
+          "name": "少女 | 采集 [一源/API]",
+          "api": "https://www.msnii.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
     {
       "group_by": "api",
       "value": "https://www.msnii.com/api/xml.php",
@@ -190,13 +231,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "msnii.com",
-          "original_name": "成人20",
+          "original_name": "美少女",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
           "key": "qist__msnii.com__106a65ab757a",
-          "name": "成人20 [三源/API]",
+          "name": "美少女 [三源/API]",
           "api": "https://www.msnii.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -221,7 +262,7 @@
       ]
     },
     {
-      "group_by": "key",
+      "group_by": "name",
       "value": "美少女",
       "different_jars": false,
       "sites": [
@@ -243,18 +284,18 @@
           "tool_reason": null
         },
         {
-          "source_id": "clun",
-          "source_label": "一源",
-          "requested_url": "https://clun.top/fun.json",
-          "used_url": "https://clun.top/fun.json",
-          "original_key": "美少女",
-          "original_name": "少女 | 采集",
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "msnii.com",
+          "original_name": "美少女",
           "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "1ab57e1099954965a022a325880e487ba13097c501c881a04251b0a495a2c979",
-          "key": "clun__美少女__1ab57e109995",
-          "name": "少女 | 采集 [一源/API]",
+          "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
+          "key": "qist__msnii.com__106a65ab757a",
+          "name": "美少女 [三源/API]",
           "api": "https://www.msnii.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -320,23 +361,6 @@
           "behavior_sha256": "2c3a9969fbaa57399ac7aed7314da6d707b142757f508b0f5ea2194aa8e15bb7",
           "key": "clun__AIvin__2c3a9969fbaa",
           "name": "AIvin | 采集 [一源/API]",
-          "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapiby.com",
-          "original_name": "★AIvin(直连)",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "f74964c6fc168b33b14210922c2e70d6eb9880cdc6f5843f47b5a6e71672fca1",
-          "key": "qist__lbapiby.com__f74964c6fc16",
-          "name": "★AIvin(直连) [三源/API]",
           "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
           "status": "retained",
           "tool_reason": null
@@ -586,13 +610,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "xrbsp.com",
-          "original_name": "成人21",
+          "original_name": "淫水机",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "29d1b004bc5813894e62ab54261c78c01b5aa6a140f81eb2df0dd4563a67af64",
           "key": "qist__xrbsp.com__29d1b004bc58",
-          "name": "成人21 [三源/API]",
+          "name": "淫水机 [三源/API]",
           "api": "https://www.xrbsp.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -661,13 +685,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "gdlsp.com",
-          "original_name": "成人19",
+          "original_name": "香奶儿",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "271278b9469ae7fef2a35e23bc2ebdc410f6486edd28079aeaa405d130f82417",
           "key": "qist__gdlsp.com__271278b9469a",
-          "name": "成人19 [三源/API]",
+          "name": "香奶儿 [三源/API]",
           "api": "https://www.gdlsp.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -813,6 +837,23 @@
           "tool_reason": null
         },
         {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "aosikazy.com",
+          "original_name": "奥斯卡",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "80834618e43423d303209f37490ad63dc076248fb5169abd05bea45b597de709",
+          "key": "qist__aosikazy.com__80834618e434",
+          "name": "奥斯卡 [三源/API]",
+          "api": "https://aosikazy.com/api.php/provide/vod/",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -876,13 +917,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "kxgav.com",
-          "original_name": "成人22",
+          "original_name": "白嫖",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "0d499b573f52e0f87ba53894bf8da7da940d2a7e5b3d113f23ab3cf0c16ab6d0",
           "key": "qist__kxgav.com__0d499b573f52",
-          "name": "成人22 [三源/API]",
+          "name": "白嫖 [三源/API]",
           "api": "https://www.kxgav.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -949,47 +990,6 @@
     },
     {
       "group_by": "api",
-      "value": "http://www.afasu.com/api/xml.php",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "clun",
-          "source_label": "一源",
-          "requested_url": "https://clun.top/fun.json",
-          "used_url": "https://clun.top/fun.json",
-          "original_key": "小湿妹",
-          "original_name": "湿妹 | 采集",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "4746d7a50d65700bd2e2dacfb0bb5189da3b8f4dc2f260502317c6e3326bc448",
-          "key": "clun__小湿妹__4746d7a50d65",
-          "name": "湿妹 | 采集 [一源/API]",
-          "api": "http://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人25",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "3e4a4b35670bb6c5e2b5481e1a9da458c2faf8265ade347eabe864182fb21769",
-          "key": "qist__afasu.com__3e4a4b35670b",
-          "name": "成人25 [三源/API]",
-          "api": "http://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "api",
       "value": "https://www.pgxdy.com/api/xml.php",
       "different_jars": false,
       "sites": [
@@ -1015,14 +1015,14 @@
           "source_label": "三源",
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "pgxdy.com",
-          "original_name": "★黄AV(直连)",
+          "original_key": "www.pgxdy.com",
+          "original_name": "黄AV",
           "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "a2b67209b40f834816afc01fb2eb0e7f2b33b5d71c7fe68fe6fed8af04902845",
-          "key": "qist__pgxdy.com__a2b67209b40f",
-          "name": "★黄AV(直连) [三源/API]",
+          "behavior_sha256": "62dcdd064024bcab7ca001e2cd4d0ad4f50fd1d8139ea80e91f4a12d1344df9f",
+          "key": "qist__www.pgxdy.com__62dcdd064024",
+          "name": "黄AV [三源/API]",
           "api": "https://www.pgxdy.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -1081,23 +1081,6 @@
           "behavior_sha256": "57e8624051e57fa4e4dae3410b378d6e03c17204b89f91c355fb011d3939e43a",
           "key": "wang__lbapi9.com__57e8624051e5",
           "name": "成人44 [二源/API]",
-          "api": "https://lbapi9.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapi9.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "7d4693df454c988ab0e2f5c3dfe86b0ab225f05e82561af80413da7dc0cb93e9",
-          "key": "qist__lbapi9.com__7d4693df454c",
-          "name": "成人26 [三源/API]",
           "api": "https://lbapi9.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
@@ -1221,6 +1204,81 @@
       ]
     },
     {
+      "group_by": "key",
+      "value": "jable",
+      "different_jars": true,
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "Jable",
+          "original_name": "Jable[js]",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://clun.top/jar/gm.jar",
+          "behavior_sha256": "703080da46579080891c46c5a7e5bf1af28282a354bd4eccc406b1fb22474a2f",
+          "key": "clun__Jable__703080da4657",
+          "name": "Jable[js] [一源/CSP]",
+          "api": "csp_GM",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "Jable",
+          "original_name": "Jable",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8",
+          "behavior_sha256": "41f4d3be89190c6f14260d947efbc94adebf075f2554497adb3c367ae002a353",
+          "key": "wang__Jable__41f4d3be8919",
+          "name": "Jable [二源/CSP]",
+          "api": "csp_Jable",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "Jable",
+          "original_name": "Jable",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+          "behavior_sha256": "c2cf6f7a342a7c1326a8a83fb6e3d3e443972b2c3b37e82f72e501e4934dc039",
+          "key": "qist__Jable__47b8851cea6a",
+          "name": "Jable [三源/CSP]",
+          "api": "csp_Jable",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "Jable",
+          "original_name": "Jable",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
+          "behavior_sha256": "aeedbafa4edcb569554d7dc6cfdfbcf734bffba931a0d22b6a3efa548e61f57e",
+          "key": "pray__Jable__aeedbafa4edc",
+          "name": "Jable [四源/CSP]",
+          "api": "csp_Jable",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
       "group_by": "api",
       "value": "csp_GM",
       "different_jars": false,
@@ -1324,81 +1382,6 @@
           "key": "clun__xojav__d10394ec1437",
           "name": "xojav[js] [一源/CSP]",
           "api": "csp_GM",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "key",
-      "value": "jable",
-      "different_jars": true,
-      "sites": [
-        {
-          "source_id": "clun",
-          "source_label": "一源",
-          "requested_url": "https://clun.top/fun.json",
-          "used_url": "https://clun.top/fun.json",
-          "original_key": "Jable",
-          "original_name": "Jable[js]",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://clun.top/jar/gm.jar",
-          "behavior_sha256": "703080da46579080891c46c5a7e5bf1af28282a354bd4eccc406b1fb22474a2f",
-          "key": "clun__Jable__703080da4657",
-          "name": "Jable[js] [一源/CSP]",
-          "api": "csp_GM",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "Jable",
-          "original_name": "Jable",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8",
-          "behavior_sha256": "41f4d3be89190c6f14260d947efbc94adebf075f2554497adb3c367ae002a353",
-          "key": "wang__Jable__41f4d3be8919",
-          "name": "Jable [二源/CSP]",
-          "api": "csp_Jable",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "Jable",
-          "original_name": "Jable",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
-          "behavior_sha256": "c2cf6f7a342a7c1326a8a83fb6e3d3e443972b2c3b37e82f72e501e4934dc039",
-          "key": "qist__Jable__47b8851cea6a",
-          "name": "Jable [三源/CSP]",
-          "api": "csp_Jable",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "Jable",
-          "original_name": "Jable",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
-          "behavior_sha256": "aeedbafa4edcb569554d7dc6cfdfbcf734bffba931a0d22b6a3efa548e61f57e",
-          "key": "pray__Jable__aeedbafa4edc",
-          "name": "Jable [四源/CSP]",
-          "api": "csp_Jable",
           "status": "retained",
           "tool_reason": null
         }
@@ -1562,8 +1545,66 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "csp_Doll",
+      "group_by": "name",
+      "value": "玩偶姐姐",
+      "different_jars": true,
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "玩偶",
+          "original_name": "玩偶姐姐",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://clun.top/pg.jar",
+          "behavior_sha256": "3139d12a788a384300b27571ca5df05b4959abfcbb28c84c4246369d3a0c48ec",
+          "key": "clun__玩偶__3139d12a788a",
+          "name": "玩偶姐姐 [一源/CSP]",
+          "api": "csp_Doll",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "drpy_js_玩偶姐姐",
+          "original_name": "玩偶姐姐",
+          "type": 3,
+          "engine": "JS",
+          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+          "behavior_sha256": "e57eb04fd9d9908179403abef75313b3bd84485cdad0ac39c2370f24ad2fab4f",
+          "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
+          "name": "玩偶姐姐 [三源/JS]",
+          "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "drpy_js_玩偶姐姐",
+          "original_name": "玩偶姐姐",
+          "type": 3,
+          "engine": "JS",
+          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
+          "behavior_sha256": "1da0387053ae42a5f9b13d0445ccb04fbcc4992e7aee035ee5eccbb9acd6e1dd",
+          "key": "pray__drpy_js_玩偶姐姐__1da0387053ae",
+          "name": "玩偶姐姐 [四源/JS]",
+          "api": "https://raw.githubusercontent.com/prayby/TVbox/master/lib/drpy2.min.js",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "key",
+      "value": "玩偶",
       "different_jars": true,
       "sites": [
         {
@@ -1631,64 +1672,6 @@
           "key": "pray__玩偶__2e225e477b3f",
           "name": "玩偶 [四源/CSP]",
           "api": "csp_Doll",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "name",
-      "value": "玩偶姐姐",
-      "different_jars": true,
-      "sites": [
-        {
-          "source_id": "clun",
-          "source_label": "一源",
-          "requested_url": "https://clun.top/fun.json",
-          "used_url": "https://clun.top/fun.json",
-          "original_key": "玩偶",
-          "original_name": "玩偶姐姐",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://clun.top/pg.jar",
-          "behavior_sha256": "3139d12a788a384300b27571ca5df05b4959abfcbb28c84c4246369d3a0c48ec",
-          "key": "clun__玩偶__3139d12a788a",
-          "name": "玩偶姐姐 [一源/CSP]",
-          "api": "csp_Doll",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "drpy_js_玩偶姐姐",
-          "original_name": "玩偶姐姐",
-          "type": 3,
-          "engine": "JS",
-          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
-          "behavior_sha256": "e57eb04fd9d9908179403abef75313b3bd84485cdad0ac39c2370f24ad2fab4f",
-          "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
-          "name": "玩偶姐姐 [三源/JS]",
-          "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/玩偶姐姐.js",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "drpy_js_玩偶姐姐",
-          "original_name": "玩偶姐姐",
-          "type": 3,
-          "engine": "JS",
-          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
-          "behavior_sha256": "1da0387053ae42a5f9b13d0445ccb04fbcc4992e7aee035ee5eccbb9acd6e1dd",
-          "key": "pray__drpy_js_玩偶姐姐__1da0387053ae",
-          "name": "玩偶姐姐 [四源/JS]",
-          "api": "https://raw.githubusercontent.com/prayby/TVbox/master/lib/drpy2.min.js",
           "status": "retained",
           "tool_reason": null
         }
@@ -1821,6 +1804,47 @@
       ]
     },
     {
+      "group_by": "name",
+      "value": "pornhub",
+      "different_jars": true,
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "csp_pornhub",
+          "original_name": "Pornhub",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://clun.top/jar/XYQ.jar",
+          "behavior_sha256": "3d56598477f0b8dfc7d8900784d4157ca0e35fd4f312baaf1960d9320a0c53be",
+          "key": "clun__csp_pornhub__3d56598477f0",
+          "name": "Pornhub [一源/CSP]",
+          "api": "csp_XYQHiker",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "drpy_js_pornhub",
+          "original_name": "Pornhub",
+          "type": 3,
+          "engine": "JS",
+          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+          "behavior_sha256": "b3ef452d94eaa8c5a4e71f8c8bc05fac886e03d5cf990e4c2e2b04a503254412",
+          "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+          "name": "Pornhub [三源/JS]",
+          "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/pornhub.js",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
       "group_by": "api",
       "value": "csp_XYQHiker",
       "different_jars": true,
@@ -1947,81 +1971,6 @@
       ]
     },
     {
-      "group_by": "key",
-      "value": "18av",
-      "different_jars": true,
-      "sites": [
-        {
-          "source_id": "clun",
-          "source_label": "一源",
-          "requested_url": "https://clun.top/fun.json",
-          "used_url": "https://clun.top/fun.json",
-          "original_key": "18AV",
-          "original_name": "18AV",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://clun.top/pg.jar",
-          "behavior_sha256": "201243e25a3de8179dfe0f2ee3c765d84b25e19721c38f72a1d29b00e878473c",
-          "key": "clun__18AV__201243e25a3d",
-          "name": "18AV [一源/CSP]",
-          "api": "csp_Eighteen",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "18AV",
-          "original_name": "18AV",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8",
-          "behavior_sha256": "7164cc11c8bf41fe62f609af55e91cebda4c93725b52723581e5480bc0e6f52c",
-          "key": "wang__18AV__7164cc11c8bf",
-          "name": "18AV [二源/CSP]",
-          "api": "csp_Eighteen",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "18AV",
-          "original_name": "18AV",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
-          "behavior_sha256": "fde72cc6e1f24b9308c26cf175f6ea71d16b219cc90abcce13cf0ba9b16e36a8",
-          "key": "qist__18AV__c73762191b6f",
-          "name": "18AV [三源/CSP]",
-          "api": "csp_Eighteen",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "18AV",
-          "original_name": "18AV",
-          "type": 3,
-          "engine": "CSP",
-          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
-          "behavior_sha256": "c6cbe8f4102b9e3fc58de8f5fd5212d5ebe898b5a562e809aa3f37a2447600c5",
-          "key": "pray__18AV__c6cbe8f4102b",
-          "name": "18AV [四源/CSP]",
-          "api": "csp_Eighteen",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
       "group_by": "name",
       "value": "18av",
       "different_jars": true,
@@ -2131,8 +2080,83 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "javbus",
+      "group_by": "api",
+      "value": "csp_Eighteen",
+      "different_jars": true,
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "18AV",
+          "original_name": "18AV",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://clun.top/pg.jar",
+          "behavior_sha256": "201243e25a3de8179dfe0f2ee3c765d84b25e19721c38f72a1d29b00e878473c",
+          "key": "clun__18AV__201243e25a3d",
+          "name": "18AV [一源/CSP]",
+          "api": "csp_Eighteen",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "18AV",
+          "original_name": "18AV",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/jar/custom_spider.jar;md5;ed850893fd0c94513677e7b98cc741a8",
+          "behavior_sha256": "7164cc11c8bf41fe62f609af55e91cebda4c93725b52723581e5480bc0e6f52c",
+          "key": "wang__18AV__7164cc11c8bf",
+          "name": "18AV [二源/CSP]",
+          "api": "csp_Eighteen",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "18AV",
+          "original_name": "18AV",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+          "behavior_sha256": "fde72cc6e1f24b9308c26cf175f6ea71d16b219cc90abcce13cf0ba9b16e36a8",
+          "key": "qist__18AV__c73762191b6f",
+          "name": "18AV [三源/CSP]",
+          "api": "csp_Eighteen",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "18AV",
+          "original_name": "18AV",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://raw.githubusercontent.com/prayby/TVbox/master/jar/pg.nogo.jar;md5;b6c07235add1a849e772d6fdae004b2a",
+          "behavior_sha256": "c6cbe8f4102b9e3fc58de8f5fd5212d5ebe898b5a562e809aa3f37a2447600c5",
+          "key": "pray__18AV__c6cbe8f4102b",
+          "name": "18AV [四源/CSP]",
+          "api": "csp_Eighteen",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "key",
+      "value": "csp_javbus",
       "different_jars": true,
       "sites": [
         {
@@ -2189,8 +2213,8 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "csp_JavDb",
+      "group_by": "key",
+      "value": "csp_javdb",
       "different_jars": true,
       "sites": [
         {
@@ -2247,8 +2271,8 @@
       ]
     },
     {
-      "group_by": "key",
-      "value": "csp_netflav",
+      "group_by": "name",
+      "value": "netflav",
       "different_jars": true,
       "sites": [
         {
@@ -2404,8 +2428,8 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "酷伦理",
+      "group_by": "key",
+      "value": "kulunli",
       "different_jars": false,
       "sites": [
         {
@@ -2486,47 +2510,6 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "成人02",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "jcspcj8.com",
-          "original_name": "成人02",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "5cb36e6ed96234b2c677b343638e1e7baaa040a0e24d1b186fd41befbd4da11f",
-          "key": "wang__jcspcj8.com__5cb36e6ed962",
-          "name": "成人02 [二源/API]",
-          "api": "http://jcspcj8.com/api?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "dadiapi.com",
-          "original_name": "成人02",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "571576e8343a0d30ac28938b1efb7194b69ade799eb9e944df17e838475d9fa7",
-          "key": "pray__dadiapi.com__571576e8343a",
-          "name": "成人02 [四源/API]",
-          "api": "http://dadiapi.com/api.php",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
       "group_by": "key",
       "value": "jcspcj8.com",
       "different_jars": false,
@@ -2568,8 +2551,8 @@
       ]
     },
     {
-      "group_by": "key",
-      "value": "wmcj8.com",
+      "group_by": "name",
+      "value": "成人02",
       "different_jars": false,
       "sites": [
         {
@@ -2577,32 +2560,32 @@
           "source_label": "二源",
           "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "wmcj8.com",
-          "original_name": "成人03",
+          "original_key": "jcspcj8.com",
+          "original_name": "成人02",
           "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "10ad48233d6e9c2bb82c08f241efc03f76fe4604e0d87474545445c84e9b9d61",
-          "key": "wang__wmcj8.com__10ad48233d6e",
-          "name": "成人03 [二源/API]",
-          "api": "http://wmcj8.com/inc/sapi.php",
+          "behavior_sha256": "5cb36e6ed96234b2c677b343638e1e7baaa040a0e24d1b186fd41befbd4da11f",
+          "key": "wang__jcspcj8.com__5cb36e6ed962",
+          "name": "成人02 [二源/API]",
+          "api": "http://jcspcj8.com/api?ac=videolist",
           "status": "retained",
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "wmcj8.com",
-          "original_name": "成人05",
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "dadiapi.com",
+          "original_name": "成人02",
           "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "277cfb504e3d85159b54b74afed54a3559c2be7b1afedca5748f7ffdb06493b3",
-          "key": "qist__wmcj8.com__277cfb504e3d",
-          "name": "成人05 [三源/API]",
-          "api": "http://wmcj8.com/inc/sapi.php",
+          "behavior_sha256": "571576e8343a0d30ac28938b1efb7194b69ade799eb9e944df17e838475d9fa7",
+          "key": "pray__dadiapi.com__571576e8343a",
+          "name": "成人02 [四源/API]",
+          "api": "http://dadiapi.com/api.php",
           "status": "retained",
           "tool_reason": null
         }
@@ -2718,13 +2701,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "91md.me",
-          "original_name": "成人07",
+          "original_name": "91麻豆",
           "type": 1,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "5d15632662d6b9dbfc40b56e025765021ea633cbc84b928735ef147115d8d56f",
           "key": "qist__91md.me__5d15632662d6",
-          "name": "成人07 [三源/API]",
+          "name": "91麻豆 [三源/API]",
           "api": "http://91md.me/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
@@ -2771,23 +2754,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "wmcj8.com",
-          "original_name": "成人05",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "277cfb504e3d85159b54b74afed54a3559c2be7b1afedca5748f7ffdb06493b3",
-          "key": "qist__wmcj8.com__277cfb504e3d",
-          "name": "成人05 [三源/API]",
-          "api": "http://wmcj8.com/inc/sapi.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -2825,64 +2791,6 @@
           "key": "wang__zmcj88.com__63f308df6ea1",
           "name": "成人06 [二源/API]",
           "api": "http://zmcj88.com/sapi?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "apilj.com",
-          "original_name": "成人06",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "e2475fbaf8a564854b0aaba81f5949f8dc25d93f5ddecb8f0e4df5bf56e10fe2",
-          "key": "qist__apilj.com__e2475fbaf8a5",
-          "name": "成人06 [三源/API]",
-          "api": "http://apilj.com/api.php/provide/vod/at/json/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "cjmygzy.com",
-          "original_name": "成人06",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "c5f075ede4fe50cf0bb73f5ad5c254230b0bf5e4f6153fc3d2c991b736a381f4",
-          "key": "pray__cjmygzy.com__c5f075ede4fe",
-          "name": "成人06 [四源/API]",
-          "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "api",
-      "value": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "cjmygzy.com",
-          "original_name": "成人07",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "ea120c8d358872d8d1a0487cd7994b8d28e786944d6b48b78af61d8ab609f286",
-          "key": "wang__cjmygzy.com__ea120c8d3588",
-          "name": "成人07 [二源/API]",
-          "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
           "status": "retained",
           "tool_reason": null
         },
@@ -2928,23 +2836,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "91md.me",
-          "original_name": "成人07",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "5d15632662d6b9dbfc40b56e025765021ea633cbc84b928735ef147115d8d56f",
-          "key": "qist__91md.me__5d15632662d6",
-          "name": "成人07 [三源/API]",
-          "api": "http://91md.me/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -2964,8 +2855,49 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "http://bttcj.com/inc/sapi.php",
+      "group_by": "key",
+      "value": "cjmygzy.com",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "cjmygzy.com",
+          "original_name": "成人07",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "ea120c8d358872d8d1a0487cd7994b8d28e786944d6b48b78af61d8ab609f286",
+          "key": "wang__cjmygzy.com__ea120c8d3588",
+          "name": "成人07 [二源/API]",
+          "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "cjmygzy.com",
+          "original_name": "成人06",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "c5f075ede4fe50cf0bb73f5ad5c254230b0bf5e4f6153fc3d2c991b736a381f4",
+          "key": "pray__cjmygzy.com__c5f075ede4fe",
+          "name": "成人06 [四源/API]",
+          "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "key",
+      "value": "bttcj.com",
       "different_jars": false,
       "sites": [
         {
@@ -3046,6 +2978,47 @@
       ]
     },
     {
+      "group_by": "key",
+      "value": "apilj.com",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "apilj.com",
+          "original_name": "成人09",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "3848ccdb040fe1a0a9550e463d5212e4967976a25688c53b8fd588f19596e571",
+          "key": "wang__apilj.com__3848ccdb040f",
+          "name": "成人09 [二源/API]",
+          "api": "http://apilj.com/api.php/provide/vod/at/json/",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "apilj.com",
+          "original_name": "成人01",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "ee5337a851c332ab36c85d800bf8e4cf13531b1d5b50d50df2ef537eb5e65514",
+          "key": "pray__apilj.com__ee5337a851c3",
+          "name": "成人01 [四源/API]",
+          "api": "http://apilj.com/api.php/provide/vod/at/json/",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
       "group_by": "name",
       "value": "成人09",
       "different_jars": false,
@@ -3104,8 +3077,8 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "http://apilj.com/api.php/provide/vod/at/json/",
+      "group_by": "name",
+      "value": "成人10",
       "different_jars": false,
       "sites": [
         {
@@ -3113,32 +3086,15 @@
           "source_label": "二源",
           "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "apilj.com",
-          "original_name": "成人09",
-          "type": 1,
+          "original_key": "dadiapi.com",
+          "original_name": "成人10",
+          "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "3848ccdb040fe1a0a9550e463d5212e4967976a25688c53b8fd588f19596e571",
-          "key": "wang__apilj.com__3848ccdb040f",
-          "name": "成人09 [二源/API]",
-          "api": "http://apilj.com/api.php/provide/vod/at/json/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "apilj.com",
-          "original_name": "成人06",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "e2475fbaf8a564854b0aaba81f5949f8dc25d93f5ddecb8f0e4df5bf56e10fe2",
-          "key": "qist__apilj.com__e2475fbaf8a5",
-          "name": "成人06 [三源/API]",
-          "api": "http://apilj.com/api.php/provide/vod/at/json/",
+          "behavior_sha256": "bc003dda37f428f31571ac9ff556b9f511f13cc3d8af2a2895eaa0217bcfeacd",
+          "key": "wang__dadiapi.com__bc003dda37f4",
+          "name": "成人10 [二源/API]",
+          "api": "http://dadiapi.com/api.php",
           "status": "retained",
           "tool_reason": null
         },
@@ -3147,23 +3103,23 @@
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "apilj.com",
-          "original_name": "成人01",
-          "type": 1,
+          "original_key": "f2dcj6.com",
+          "original_name": "成人10",
+          "type": 0,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "ee5337a851c332ab36c85d800bf8e4cf13531b1d5b50d50df2ef537eb5e65514",
-          "key": "pray__apilj.com__ee5337a851c3",
-          "name": "成人01 [四源/API]",
-          "api": "http://apilj.com/api.php/provide/vod/at/json/",
+          "behavior_sha256": "50bc87346e7dd9a705712969d2e7bf5b15357101b011837ec32199392896fc98",
+          "key": "pray__f2dcj6.com__50bc87346e7d",
+          "name": "成人10 [四源/API]",
+          "api": "http://f2dcj6.com/sapi?ac=videolist",
           "status": "retained",
           "tool_reason": null
         }
       ]
     },
     {
-      "group_by": "api",
-      "value": "http://dadiapi.com/api.php",
+      "group_by": "key",
+      "value": "dadiapi.com",
       "different_jars": false,
       "sites": [
         {
@@ -3214,47 +3170,6 @@
           "key": "pray__dadiapi.com__571576e8343a",
           "name": "成人02 [四源/API]",
           "api": "http://dadiapi.com/api.php",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "name",
-      "value": "成人10",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "dadiapi.com",
-          "original_name": "成人10",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "bc003dda37f428f31571ac9ff556b9f511f13cc3d8af2a2895eaa0217bcfeacd",
-          "key": "wang__dadiapi.com__bc003dda37f4",
-          "name": "成人10 [二源/API]",
-          "api": "http://dadiapi.com/api.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "f2dcj6.com",
-          "original_name": "成人10",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "50bc87346e7dd9a705712969d2e7bf5b15357101b011837ec32199392896fc98",
-          "key": "pray__f2dcj6.com__50bc87346e7d",
-          "name": "成人10 [四源/API]",
-          "api": "http://f2dcj6.com/sapi?ac=videolist",
           "status": "retained",
           "tool_reason": null
         }
@@ -3425,8 +3340,8 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "http://llzxcj.com/inc/sck.php?ac=videolist",
+      "group_by": "key",
+      "value": "llzxcj.com",
       "different_jars": false,
       "sites": [
         {
@@ -3524,47 +3439,6 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "http://f2dcj6.com/sapi?ac=videolist",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "f2dcj6.com",
-          "original_name": "成人16",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "d63acdc11144c7a9799a089b1fa1f65adc1b3d4f97a7f26aa592ee827a3a69ce",
-          "key": "wang__f2dcj6.com__d63acdc11144",
-          "name": "成人16 [二源/API]",
-          "api": "http://f2dcj6.com/sapi?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "f2dcj6.com",
-          "original_name": "成人10",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "50bc87346e7dd9a705712969d2e7bf5b15357101b011837ec32199392896fc98",
-          "key": "pray__f2dcj6.com__50bc87346e7d",
-          "name": "成人10 [四源/API]",
-          "api": "http://f2dcj6.com/sapi?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
       "group_by": "name",
       "value": "成人16",
       "different_jars": false,
@@ -3600,6 +3474,47 @@
           "key": "pray__msnii.com__f8026d76e697",
           "name": "成人16 [四源/API]",
           "api": "https://www.msnii.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "api",
+      "value": "http://f2dcj6.com/sapi?ac=videolist",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "f2dcj6.com",
+          "original_name": "成人16",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "d63acdc11144c7a9799a089b1fa1f65adc1b3d4f97a7f26aa592ee827a3a69ce",
+          "key": "wang__f2dcj6.com__d63acdc11144",
+          "name": "成人16 [二源/API]",
+          "api": "http://f2dcj6.com/sapi?ac=videolist",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "f2dcj6.com",
+          "original_name": "成人10",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "50bc87346e7dd9a705712969d2e7bf5b15357101b011837ec32199392896fc98",
+          "key": "pray__f2dcj6.com__50bc87346e7d",
+          "name": "成人10 [四源/API]",
+          "api": "http://f2dcj6.com/sapi?ac=videolist",
           "status": "retained",
           "tool_reason": null
         }
@@ -3647,8 +3562,8 @@
       ]
     },
     {
-      "group_by": "key",
-      "value": "ggmmzy.com",
+      "group_by": "api",
+      "value": "http://www.ggmmzy.com:9999/inc/xml",
       "different_jars": false,
       "sites": [
         {
@@ -3751,23 +3666,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "gdlsp.com",
-          "original_name": "成人19",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "271278b9469ae7fef2a35e23bc2ebdc410f6486edd28079aeaa405d130f82417",
-          "key": "qist__gdlsp.com__271278b9469a",
-          "name": "成人19 [三源/API]",
-          "api": "https://www.gdlsp.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -3805,23 +3703,6 @@
           "key": "wang__jializyzapi.com__f92afdc1fcf0",
           "name": "成人20 [二源/API]",
           "api": "http://www.jializyzapi.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "msnii.com",
-          "original_name": "成人20",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
-          "key": "qist__msnii.com__106a65ab757a",
-          "name": "成人20 [三源/API]",
-          "api": "https://www.msnii.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
         },
@@ -3867,23 +3748,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "xrbsp.com",
-          "original_name": "成人21",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "29d1b004bc5813894e62ab54261c78c01b5aa6a140f81eb2df0dd4563a67af64",
-          "key": "qist__xrbsp.com__29d1b004bc58",
-          "name": "成人21 [三源/API]",
-          "api": "https://www.xrbsp.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -3925,23 +3789,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "kxgav.com",
-          "original_name": "成人22",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "0d499b573f52e0f87ba53894bf8da7da940d2a7e5b3d113f23ab3cf0c16ab6d0",
-          "key": "qist__kxgav.com__0d499b573f52",
-          "name": "成人22 [三源/API]",
-          "api": "https://www.kxgav.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -3955,6 +3802,47 @@
           "key": "pray__afasu.com__fdab9da57169",
           "name": "成人22 [四源/API]",
           "api": "https://www.afasu.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "name",
+      "value": "成人23",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "madouse.la",
+          "original_name": "成人23",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "54a956219920223b7f395faae1867d2807a8374d57fe01b71259c4394f39f1ac",
+          "key": "wang__madouse.la__54a956219920",
+          "name": "成人23 [二源/API]",
+          "api": "http://madouse.la/api.php/provide/vod/",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "kkzy.me",
+          "original_name": "成人23",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "db069a0434bfa85458305df9526f8a3a8439e196694e156e7ac98601c3727809",
+          "key": "pray__kkzy.me__db069a0434bf",
+          "name": "成人23 [四源/API]",
+          "api": "https://kkzy.me/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         }
@@ -4013,47 +3901,6 @@
           "key": "pray__madouse.la__830751357dfe",
           "name": "成人13 [四源/API]",
           "api": "http://madouse.la/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "name",
-      "value": "成人23",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "madouse.la",
-          "original_name": "成人23",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "54a956219920223b7f395faae1867d2807a8374d57fe01b71259c4394f39f1ac",
-          "key": "wang__madouse.la__54a956219920",
-          "name": "成人23 [二源/API]",
-          "api": "http://madouse.la/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "kkzy.me",
-          "original_name": "成人23",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "db069a0434bfa85458305df9526f8a3a8439e196694e156e7ac98601c3727809",
-          "key": "pray__kkzy.me__db069a0434bf",
-          "name": "成人23 [四源/API]",
-          "api": "https://kkzy.me/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         }
@@ -4123,23 +3970,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人25",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "3e4a4b35670bb6c5e2b5481e1a9da458c2faf8265ade347eabe864182fb21769",
-          "key": "qist__afasu.com__3e4a4b35670b",
-          "name": "成人25 [三源/API]",
-          "api": "http://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -4159,66 +3989,8 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "成人26",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "feifei67.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "df00a9c52b3b76a5e2cd49186e80048f156e0442e6397822e4bfdee15677f96d",
-          "key": "wang__feifei67.com__df00a9c52b3b",
-          "name": "成人26 [二源/API]",
-          "api": "http://www.feifei67.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapi9.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "7d4693df454c988ab0e2f5c3dfe86b0ab225f05e82561af80413da7dc0cb93e9",
-          "key": "qist__lbapi9.com__7d4693df454c",
-          "name": "成人26 [三源/API]",
-          "api": "https://lbapi9.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "lbapi9.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "2cdfa2cb3ee4e2974c5008f82ccdf0ac3f7d507dfb896152d3094c824e9ebff8",
-          "key": "pray__lbapi9.com__2cdfa2cb3ee4",
-          "name": "成人26 [四源/API]",
-          "api": "https://lbapi9.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "key",
-      "value": "feifei67.com",
+      "group_by": "api",
+      "value": "http://www.feifei67.com/api.php/provide/vod/",
       "different_jars": false,
       "sites": [
         {
@@ -4252,6 +4024,47 @@
           "key": "pray__feifei67.com__80121672fffb",
           "name": "成人08 [四源/API]",
           "api": "http://www.feifei67.com/api.php/provide/vod/",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "group_by": "name",
+      "value": "成人26",
+      "different_jars": false,
+      "sites": [
+        {
+          "source_id": "wang",
+          "source_label": "二源",
+          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
+          "original_key": "feifei67.com",
+          "original_name": "成人26",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "df00a9c52b3b76a5e2cd49186e80048f156e0442e6397822e4bfdee15677f96d",
+          "key": "wang__feifei67.com__df00a9c52b3b",
+          "name": "成人26 [二源/API]",
+          "api": "http://www.feifei67.com/api.php/provide/vod/",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "pray",
+          "source_label": "四源",
+          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
+          "original_key": "lbapi9.com",
+          "original_name": "成人26",
+          "type": 1,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "2cdfa2cb3ee4e2974c5008f82ccdf0ac3f7d507dfb896152d3094c824e9ebff8",
+          "key": "pray__lbapi9.com__2cdfa2cb3ee4",
+          "name": "成人26 [四源/API]",
+          "api": "https://lbapi9.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         }
@@ -4326,13 +4139,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "xrbsp.com",
-          "original_name": "成人21",
+          "original_name": "淫水机",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "29d1b004bc5813894e62ab54261c78c01b5aa6a140f81eb2df0dd4563a67af64",
           "key": "qist__xrbsp.com__29d1b004bc58",
-          "name": "成人21 [三源/API]",
+          "name": "淫水机 [三源/API]",
           "api": "https://www.xrbsp.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -4357,8 +4170,8 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "https://caiji.huakuiapi.com/inc/apijson_vod.php",
+      "group_by": "key",
+      "value": "caiji.huakuiapi.com",
       "different_jars": false,
       "sites": [
         {
@@ -4425,13 +4238,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "msnii.com",
-          "original_name": "成人20",
+          "original_name": "美少女",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
           "key": "qist__msnii.com__106a65ab757a",
-          "name": "成人20 [三源/API]",
+          "name": "美少女 [三源/API]",
           "api": "https://www.msnii.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -4456,8 +4269,8 @@
       ]
     },
     {
-      "group_by": "api",
-      "value": "https://kkzy.me/api.php/provide/vod/",
+      "group_by": "key",
+      "value": "kkzy.me",
       "different_jars": false,
       "sites": [
         {
@@ -4539,64 +4352,6 @@
     },
     {
       "group_by": "key",
-      "value": "afasu.com",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "wang",
-          "source_label": "二源",
-          "requested_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/wangwanchao1988/TVBox-0/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人37",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "748518ff81335d8f48a3c7b2207b3942a992a8bb8d2bca4fc44a8dcbd6e83d7b",
-          "key": "wang__afasu.com__748518ff8133",
-          "name": "成人37 [二源/API]",
-          "api": "https://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人25",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "3e4a4b35670bb6c5e2b5481e1a9da458c2faf8265ade347eabe864182fb21769",
-          "key": "qist__afasu.com__3e4a4b35670b",
-          "name": "成人25 [三源/API]",
-          "api": "http://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人22",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "fdab9da57169a4f404ca61d53482ef336dcfab27f506553faeb3fe216cc2eae1",
-          "key": "pray__afasu.com__fdab9da57169",
-          "name": "成人22 [四源/API]",
-          "api": "https://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "key",
       "value": "gdlsp.com",
       "different_jars": false,
       "sites": [
@@ -4623,13 +4378,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "gdlsp.com",
-          "original_name": "成人19",
+          "original_name": "香奶儿",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "271278b9469ae7fef2a35e23bc2ebdc410f6486edd28079aeaa405d130f82417",
           "key": "qist__gdlsp.com__271278b9469a",
-          "name": "成人19 [三源/API]",
+          "name": "香奶儿 [三源/API]",
           "api": "https://www.gdlsp.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -4681,13 +4436,13 @@
           "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
           "original_key": "kxgav.com",
-          "original_name": "成人22",
+          "original_name": "白嫖",
           "type": 0,
           "engine": "API",
           "jar": null,
           "behavior_sha256": "0d499b573f52e0f87ba53894bf8da7da940d2a7e5b3d113f23ab3cf0c16ab6d0",
           "key": "qist__kxgav.com__0d499b573f52",
-          "name": "成人22 [三源/API]",
+          "name": "白嫖 [三源/API]",
           "api": "https://www.kxgav.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
@@ -4729,23 +4484,6 @@
           "behavior_sha256": "57e8624051e57fa4e4dae3410b378d6e03c17204b89f91c355fb011d3939e43a",
           "key": "wang__lbapi9.com__57e8624051e5",
           "name": "成人44 [二源/API]",
-          "api": "https://lbapi9.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapi9.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "7d4693df454c988ab0e2f5c3dfe86b0ab225f05e82561af80413da7dc0cb93e9",
-          "key": "qist__lbapi9.com__7d4693df454c",
-          "name": "成人26 [三源/API]",
           "api": "https://lbapi9.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
@@ -5193,7 +4931,7 @@
       ]
     },
     {
-      "group_by": "name",
+      "group_by": "key",
       "value": "alist",
       "different_jars": true,
       "sites": [
@@ -5292,8 +5030,8 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "推送",
+      "group_by": "key",
+      "value": "push_agent",
       "different_jars": true,
       "sites": [
         {
@@ -5586,10 +5324,10 @@
           "type": 1,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "baae36f518448e95248b1256a8e138662113f899d41d90ae429ac51698e73401",
+          "behavior_sha256": "d151cce9e647b2991e0219da3431f5521edecf9f22431ed607394906f887a362",
           "key": "qist__量子__baae36f51844",
           "name": "量子 [三源/API]",
-          "api": "https://cj.lziapi.com/api.php/provide/vod",
+          "api": "https://lzzyapi.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -5627,10 +5365,10 @@
           "type": 1,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "3c1e0fa5c632c80595e3bc5d94a6647639c6a785cc3bc2b176f5755408a2183c",
+          "behavior_sha256": "ac85de81ca4564ad5e67fe4e0a6e7d925a21d45bcde4361732311b6ed7ec1f6c",
           "key": "qist__非凡__3c1e0fa5c632",
           "name": "非凡 [三源/API]",
-          "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+          "api": "https://api.ffzyapi.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -5689,88 +5427,6 @@
           "key": "pray__玉兔资源__578d1a104fa0",
           "name": "玉兔资源 [四源/API]",
           "api": "https://apiyutu.com/api.php/provide/vod/at/xml/",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "key",
-      "value": "lbapiby.com",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapiby.com",
-          "original_name": "★AIvin(直连)",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "f74964c6fc168b33b14210922c2e70d6eb9880cdc6f5843f47b5a6e71672fca1",
-          "key": "qist__lbapiby.com__f74964c6fc16",
-          "name": "★AIvin(直连) [三源/API]",
-          "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "lbapiby.com",
-          "original_name": "成人14",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "65a46d4605f53aabd93513e31f0285020f99904c43ea238716da5d0c9cbaae2e",
-          "key": "pray__lbapiby.com__65a46d4605f5",
-          "name": "成人14 [四源/API]",
-          "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-          "status": "retained",
-          "tool_reason": null
-        }
-      ]
-    },
-    {
-      "group_by": "key",
-      "value": "pgxdy.com",
-      "different_jars": false,
-      "sites": [
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "pgxdy.com",
-          "original_name": "★黄AV(直连)",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "a2b67209b40f834816afc01fb2eb0e7f2b33b5d71c7fe68fe6fed8af04902845",
-          "key": "qist__pgxdy.com__a2b67209b40f",
-          "name": "★黄AV(直连) [三源/API]",
-          "api": "https://www.pgxdy.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "pray",
-          "source_label": "四源",
-          "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
-          "original_key": "pgxdy.com",
-          "original_name": "成人21",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "81d08611a00dbfa0a231ea68a4914a4931bbfed5aa56dd99b4246621335db43e",
-          "key": "pray__pgxdy.com__81d08611a00d",
-          "name": "成人21 [四源/API]",
-          "api": "https://www.pgxdy.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
         }
@@ -6040,8 +5696,8 @@
       ]
     },
     {
-      "group_by": "name",
-      "value": "朱古力",
+      "group_by": "key",
+      "value": "drpy_js_朱古力",
       "different_jars": true,
       "sites": [
         {
@@ -6243,6 +5899,45 @@
   ],
   "name_collisions": [
     {
+      "name": "美少女",
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "美少女",
+          "original_name": "美少女",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "8bb6d3fe17330ee044aeb123f64420a108450fac64c76a18eabffcf98b0a595d",
+          "key": "clun__美少女__8bb6d3fe1733",
+          "name": "美少女 [一源/API]",
+          "api": "https://www.msnii.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "msnii.com",
+          "original_name": "美少女",
+          "type": 0,
+          "engine": "API",
+          "jar": null,
+          "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
+          "key": "qist__msnii.com__106a65ab757a",
+          "name": "美少女 [三源/API]",
+          "api": "https://www.msnii.com/api/xml.php",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
       "name": "av | 采集",
       "sites": [
         {
@@ -6332,6 +6027,45 @@
           "key": "pray__drpy_js_玩偶姐姐__1da0387053ae",
           "name": "玩偶姐姐 [四源/JS]",
           "api": "https://raw.githubusercontent.com/prayby/TVbox/master/lib/drpy2.min.js",
+          "status": "retained",
+          "tool_reason": null
+        }
+      ]
+    },
+    {
+      "name": "pornhub",
+      "sites": [
+        {
+          "source_id": "clun",
+          "source_label": "一源",
+          "requested_url": "https://clun.top/fun.json",
+          "used_url": "https://clun.top/fun.json",
+          "original_key": "csp_pornhub",
+          "original_name": "Pornhub",
+          "type": 3,
+          "engine": "CSP",
+          "jar": "https://clun.top/jar/XYQ.jar",
+          "behavior_sha256": "3d56598477f0b8dfc7d8900784d4157ca0e35fd4f312baaf1960d9320a0c53be",
+          "key": "clun__csp_pornhub__3d56598477f0",
+          "name": "Pornhub [一源/CSP]",
+          "api": "csp_XYQHiker",
+          "status": "retained",
+          "tool_reason": null
+        },
+        {
+          "source_id": "qist",
+          "source_label": "三源",
+          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+          "original_key": "drpy_js_pornhub",
+          "original_name": "Pornhub",
+          "type": 3,
+          "engine": "JS",
+          "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+          "behavior_sha256": "b3ef452d94eaa8c5a4e71f8c8bc05fac886e03d5cf990e4c2e2b04a503254412",
+          "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+          "name": "Pornhub [三源/JS]",
+          "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/pornhub.js",
           "status": "retained",
           "tool_reason": null
         }
@@ -6850,23 +6584,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "wmcj8.com",
-          "original_name": "成人05",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "277cfb504e3d85159b54b74afed54a3559c2be7b1afedca5748f7ffdb06493b3",
-          "key": "qist__wmcj8.com__277cfb504e3d",
-          "name": "成人05 [三源/API]",
-          "api": "http://wmcj8.com/inc/sapi.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -6906,23 +6623,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "apilj.com",
-          "original_name": "成人06",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "e2475fbaf8a564854b0aaba81f5949f8dc25d93f5ddecb8f0e4df5bf56e10fe2",
-          "key": "qist__apilj.com__e2475fbaf8a5",
-          "name": "成人06 [三源/API]",
-          "api": "http://apilj.com/api.php/provide/vod/at/json/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -6958,23 +6658,6 @@
           "key": "wang__cjmygzy.com__ea120c8d3588",
           "name": "成人07 [二源/API]",
           "api": "http://cjmygzy.com/inc/sapi.php?ac=videolist",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "91md.me",
-          "original_name": "成人07",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "5d15632662d6b9dbfc40b56e025765021ea633cbc84b928735ef147115d8d56f",
-          "key": "qist__91md.me__5d15632662d6",
-          "name": "成人07 [三源/API]",
-          "api": "http://91md.me/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -7481,23 +7164,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "gdlsp.com",
-          "original_name": "成人19",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "271278b9469ae7fef2a35e23bc2ebdc410f6486edd28079aeaa405d130f82417",
-          "key": "qist__gdlsp.com__271278b9469a",
-          "name": "成人19 [三源/API]",
-          "api": "https://www.gdlsp.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -7533,23 +7199,6 @@
           "key": "wang__jializyzapi.com__f92afdc1fcf0",
           "name": "成人20 [二源/API]",
           "api": "http://www.jializyzapi.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "msnii.com",
-          "original_name": "成人20",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "106a65ab757a8193d3470818992f5f9fa5675adba35ad776a88959e493be6615",
-          "key": "qist__msnii.com__106a65ab757a",
-          "name": "成人20 [三源/API]",
-          "api": "https://www.msnii.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
         },
@@ -7593,23 +7242,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "xrbsp.com",
-          "original_name": "成人21",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "29d1b004bc5813894e62ab54261c78c01b5aa6a140f81eb2df0dd4563a67af64",
-          "key": "qist__xrbsp.com__29d1b004bc58",
-          "name": "成人21 [三源/API]",
-          "api": "https://www.xrbsp.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -7645,23 +7277,6 @@
           "key": "wang__caiji25.com__993749c4acd1",
           "name": "成人22 [二源/API]",
           "api": "http://www.caiji25.com/home/cjapi/p0as/mc10/vod/xml",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "kxgav.com",
-          "original_name": "成人22",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "0d499b573f52e0f87ba53894bf8da7da940d2a7e5b3d113f23ab3cf0c16ab6d0",
-          "key": "qist__kxgav.com__0d499b573f52",
-          "name": "成人22 [三源/API]",
-          "api": "https://www.kxgav.com/api/xml.php",
           "status": "retained",
           "tool_reason": null
         },
@@ -7783,23 +7398,6 @@
           "tool_reason": null
         },
         {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "afasu.com",
-          "original_name": "成人25",
-          "type": 0,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "3e4a4b35670bb6c5e2b5481e1a9da458c2faf8265ade347eabe864182fb21769",
-          "key": "qist__afasu.com__3e4a4b35670b",
-          "name": "成人25 [三源/API]",
-          "api": "http://www.afasu.com/api/xml.php",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
           "source_id": "pray",
           "source_label": "四源",
           "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -7835,23 +7433,6 @@
           "key": "wang__feifei67.com__df00a9c52b3b",
           "name": "成人26 [二源/API]",
           "api": "http://www.feifei67.com/api.php/provide/vod/",
-          "status": "retained",
-          "tool_reason": null
-        },
-        {
-          "source_id": "qist",
-          "source_label": "三源",
-          "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
-          "original_key": "lbapi9.com",
-          "original_name": "成人26",
-          "type": 1,
-          "engine": "API",
-          "jar": null,
-          "behavior_sha256": "7d4693df454c988ab0e2f5c3dfe86b0ab225f05e82561af80413da7dc0cb93e9",
-          "key": "qist__lbapi9.com__7d4693df454c",
-          "name": "成人26 [三源/API]",
-          "api": "https://lbapi9.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -8374,10 +7955,10 @@
           "type": 1,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "baae36f518448e95248b1256a8e138662113f899d41d90ae429ac51698e73401",
+          "behavior_sha256": "d151cce9e647b2991e0219da3431f5521edecf9f22431ed607394906f887a362",
           "key": "qist__量子__baae36f51844",
           "name": "量子 [三源/API]",
-          "api": "https://cj.lziapi.com/api.php/provide/vod",
+          "api": "https://lzzyapi.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -8413,10 +7994,10 @@
           "type": 1,
           "engine": "API",
           "jar": null,
-          "behavior_sha256": "3c1e0fa5c632c80595e3bc5d94a6647639c6a785cc3bc2b176f5755408a2183c",
+          "behavior_sha256": "ac85de81ca4564ad5e67fe4e0a6e7d925a21d45bcde4361732311b6ed7ec1f6c",
           "key": "qist__非凡__3c1e0fa5c632",
           "name": "非凡 [三源/API]",
-          "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+          "api": "https://api.ffzyapi.com/api.php/provide/vod/",
           "status": "retained",
           "tool_reason": null
         },
@@ -9984,6 +9565,125 @@
     },
     {
       "source_id": "qist",
+      "old_key": "drpy_js_91porn",
+      "new_key": "qist__drpy_js_91porn__3a3e61cd971a",
+      "old_name": "91porn",
+      "new_name": "91porn [三源/JS]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "drpy_js_xvideos",
+      "new_key": "qist__drpy_js_xvideos__b38c619a3b5a",
+      "old_name": "Xvideos",
+      "new_name": "Xvideos [三源/JS]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "drpy_js_pornhub",
+      "new_key": "qist__drpy_js_pornhub__b3ef452d94ea",
+      "old_name": "Pornhub",
+      "new_name": "Pornhub [三源/JS]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_久久瑟瑟",
+      "new_key": "qist__py_久久瑟瑟__b3902a1481f4",
+      "old_name": "久久瑟瑟",
+      "new_name": "久久瑟瑟 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_R星精选",
+      "new_key": "qist__py_R星精选__83735125a04e",
+      "old_name": "R星精选",
+      "new_name": "R星精选 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_ts7v",
+      "new_key": "qist__py_ts7v__da6f7dfbc745",
+      "old_name": "ts7v",
+      "new_name": "ts7v [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_超短剧",
+      "new_key": "qist__py_超短剧__aa4f99317df5",
+      "old_name": "超短剧",
+      "new_name": "超短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_西瓜短剧",
+      "new_key": "qist__py_西瓜短剧__7e1cf153f688",
+      "old_name": "西瓜短剧",
+      "new_name": "西瓜短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_咪咕AI",
+      "new_key": "qist__py_咪咕AI__93c6a0d4bd12",
+      "old_name": "咪咕AI",
+      "new_name": "咪咕AI [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_芒果AI",
+      "new_key": "qist__py_芒果AI__64d488f2b1b8",
+      "old_name": "芒果AI",
+      "new_name": "芒果AI [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_柚子短剧",
+      "new_key": "qist__py_柚子短剧__15e7af6d8955",
+      "old_name": "柚子短剧",
+      "new_name": "柚子短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_橙子短剧",
+      "new_key": "qist__py_橙子短剧__7820791ce1b9",
+      "old_name": "橙子短剧",
+      "new_name": "橙子短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_橙果短剧",
+      "new_key": "qist__py_橙果短剧__86e5b3e46a66",
+      "old_name": "橙果短剧",
+      "new_name": "橙果短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_黄桃短剧",
+      "new_key": "qist__py_黄桃短剧__e05361e68ccd",
+      "old_name": "黄桃短剧",
+      "new_name": "黄桃短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_小钢炮",
+      "new_key": "qist__py_小钢炮__c94030999a0c",
+      "old_name": "小钢炮",
+      "new_name": "小钢炮 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_野果短剧",
+      "new_key": "qist__py_野果短剧__351024918244",
+      "old_name": "野果短剧",
+      "new_name": "野果短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "py_黄果",
+      "new_key": "qist__py_黄果__9b3d5cb8a7c9",
+      "old_name": "黄果 • 短剧",
+      "new_name": "黄果 • 短剧 [三源/Python]"
+    },
+    {
+      "source_id": "qist",
       "old_key": "155zy.com",
       "new_key": "qist__155zy.com__7c937c0137f1",
       "old_name": "♥155(直连)",
@@ -9998,10 +9698,10 @@
     },
     {
       "source_id": "qist",
-      "old_key": "lebozy.com",
-      "new_key": "qist__lebozy.com__2f43fe8c409a",
-      "old_name": "💕乐播(直连)",
-      "new_name": "💕乐播(直连) [三源/API]"
+      "old_key": "aosikazy.com",
+      "new_key": "qist__aosikazy.com__80834618e434",
+      "old_name": "奥斯卡",
+      "new_name": "奥斯卡 [三源/API]"
     },
     {
       "source_id": "qist",
@@ -10061,10 +9761,10 @@
     },
     {
       "source_id": "qist",
-      "old_key": "lajiaozy.com",
-      "new_key": "qist__lajiaozy.com__4bf7a954be0b",
-      "old_name": "辣椒(FQ)",
-      "new_name": "辣椒(FQ) [三源/API]"
+      "old_key": "hongniuzy.com",
+      "new_key": "qist__hongniuzy.com__bb71481a3106",
+      "old_name": "红牛",
+      "new_name": "红牛 [三源/API]"
     },
     {
       "source_id": "qist",
@@ -10096,24 +9796,24 @@
     },
     {
       "source_id": "qist",
-      "old_key": "wmcj8.com",
-      "new_key": "qist__wmcj8.com__277cfb504e3d",
-      "old_name": "成人05",
-      "new_name": "成人05 [三源/API]"
-    },
-    {
-      "source_id": "qist",
-      "old_key": "apilj.com",
-      "new_key": "qist__apilj.com__e2475fbaf8a5",
-      "old_name": "成人06",
-      "new_name": "成人06 [三源/API]"
+      "old_key": "ckzy.me",
+      "new_key": "qist__ckzy.me__4d708d1c88e7",
+      "old_name": "CK资源",
+      "new_name": "CK资源 [三源/API]"
     },
     {
       "source_id": "qist",
       "old_key": "91md.me",
       "new_key": "qist__91md.me__5d15632662d6",
-      "old_name": "成人07",
-      "new_name": "成人07 [三源/API]"
+      "old_name": "91麻豆",
+      "new_name": "91麻豆 [三源/API]"
+    },
+    {
+      "source_id": "qist",
+      "old_key": "www.pgxdy.com",
+      "new_key": "qist__www.pgxdy.com__62dcdd064024",
+      "old_name": "黄AV",
+      "new_name": "黄AV [三源/API]"
     },
     {
       "source_id": "qist",
@@ -10131,66 +9831,31 @@
     },
     {
       "source_id": "qist",
-      "old_key": "afasu.com",
-      "new_key": "qist__afasu.com__3e4a4b35670b",
-      "old_name": "成人25",
-      "new_name": "成人25 [三源/API]"
-    },
-    {
-      "source_id": "qist",
       "old_key": "gdlsp.com",
       "new_key": "qist__gdlsp.com__271278b9469a",
-      "old_name": "成人19",
-      "new_name": "成人19 [三源/API]"
+      "old_name": "香奶儿",
+      "new_name": "香奶儿 [三源/API]"
     },
     {
       "source_id": "qist",
       "old_key": "msnii.com",
       "new_key": "qist__msnii.com__106a65ab757a",
-      "old_name": "成人20",
-      "new_name": "成人20 [三源/API]"
+      "old_name": "美少女",
+      "new_name": "美少女 [三源/API]"
     },
     {
       "source_id": "qist",
       "old_key": "xrbsp.com",
       "new_key": "qist__xrbsp.com__29d1b004bc58",
-      "old_name": "成人21",
-      "new_name": "成人21 [三源/API]"
+      "old_name": "淫水机",
+      "new_name": "淫水机 [三源/API]"
     },
     {
       "source_id": "qist",
       "old_key": "kxgav.com",
       "new_key": "qist__kxgav.com__0d499b573f52",
-      "old_name": "成人22",
-      "new_name": "成人22 [三源/API]"
-    },
-    {
-      "source_id": "qist",
-      "old_key": "lbapi9.com",
-      "new_key": "qist__lbapi9.com__7d4693df454c",
-      "old_name": "成人26",
-      "new_name": "成人26 [三源/API]"
-    },
-    {
-      "source_id": "qist",
-      "old_key": "bt4.cc",
-      "new_key": "qist__bt4.cc__78bf822fa849",
-      "old_name": "★91麻豆②(直连)",
-      "new_name": "★91麻豆②(直连) [三源/API]"
-    },
-    {
-      "source_id": "qist",
-      "old_key": "lbapiby.com",
-      "new_key": "qist__lbapiby.com__f74964c6fc16",
-      "old_name": "★AIvin(直连)",
-      "new_name": "★AIvin(直连) [三源/API]"
-    },
-    {
-      "source_id": "qist",
-      "old_key": "pgxdy.com",
-      "new_key": "qist__pgxdy.com__a2b67209b40f",
-      "old_name": "★黄AV(直连)",
-      "new_name": "★黄AV(直连) [三源/API]"
+      "old_name": "白嫖",
+      "new_name": "白嫖 [三源/API]"
     },
     {
       "source_id": "qist",
@@ -11733,6 +11398,74 @@
         {
           "key": "qist__drpy_js_朱古力__2e6e19edb220",
           "field": "jar"
+        },
+        {
+          "key": "qist__drpy_js_91porn__3a3e61cd971a",
+          "field": "jar"
+        },
+        {
+          "key": "qist__drpy_js_xvideos__b38c619a3b5a",
+          "field": "jar"
+        },
+        {
+          "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_久久瑟瑟__b3902a1481f4",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_R星精选__83735125a04e",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_ts7v__da6f7dfbc745",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_超短剧__aa4f99317df5",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_西瓜短剧__7e1cf153f688",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_咪咕AI__93c6a0d4bd12",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_芒果AI__64d488f2b1b8",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_柚子短剧__15e7af6d8955",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_橙子短剧__7820791ce1b9",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_橙果短剧__86e5b3e46a66",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_黄桃短剧__e05361e68ccd",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_小钢炮__c94030999a0c",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_野果短剧__351024918244",
+          "field": "jar"
+        },
+        {
+          "key": "qist__py_黄果__9b3d5cb8a7c9",
+          "field": "jar"
         }
       ]
     },
@@ -11816,6 +11549,210 @@
       "used_by": [
         {
           "key": "qist__drpy_js_朱古力__2e6e19edb220",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js/91porn.js",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__drpy_js_91porn__3a3e61cd971a",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js/xvideos.js",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__drpy_js_xvideos__b38c619a3b5a",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/js/pornhub.js",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/久久瑟瑟.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_久久瑟瑟__b3902a1481f4",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/R星精选.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_R星精选__83735125a04e",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/ts7v.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_ts7v__da6f7dfbc745",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/超短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_超短剧__aa4f99317df5",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/西瓜短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_西瓜短剧__7e1cf153f688",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/咪咕AI.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_咪咕AI__93c6a0d4bd12",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/芒果AI.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_芒果AI__64d488f2b1b8",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/柚子短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_柚子短剧__15e7af6d8955",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/橙子短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_橙子短剧__7820791ce1b9",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/橙果短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_橙果短剧__86e5b3e46a66",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/黄桃短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_黄桃短剧__e05361e68ccd",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/小钢炮.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_小钢炮__c94030999a0c",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/野果短剧.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_野果短剧__351024918244",
+          "field": "api"
+        }
+      ]
+    },
+    {
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/py/黄果.py",
+      "kind": "script",
+      "status": "仅记录 URL，未下载、未执行、未审计代码",
+      "checksum_status": "无校验声明",
+      "used_by": [
+        {
+          "key": "qist__py_黄果__9b3d5cb8a7c9",
           "field": "api"
         }
       ]
@@ -12363,31 +12300,11 @@
     },
     {
       "key": "qist__非凡__3c1e0fa5c632",
-      "field": "api",
-      "url": "http://cj.ffzyapi.com/api.php/provide/vod"
-    },
-    {
-      "key": "qist__非凡__3c1e0fa5c632",
       "field": "playUrl",
       "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
     },
     {
       "key": "qist__ffzy.tv__8322460bc118",
-      "field": "playUrl",
-      "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
-    },
-    {
-      "key": "qist__wmcj8.com__277cfb504e3d",
-      "field": "api",
-      "url": "http://wmcj8.com/inc/sapi.php"
-    },
-    {
-      "key": "qist__apilj.com__e2475fbaf8a5",
-      "field": "api",
-      "url": "http://apilj.com/api.php/provide/vod/at/json/"
-    },
-    {
-      "key": "qist__apilj.com__e2475fbaf8a5",
       "field": "playUrl",
       "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
     },
@@ -12410,26 +12327,6 @@
       "key": "qist__api.11bat.com__fe5c232d473f",
       "field": "api",
       "url": "http://api.11bat.com/api.php/provide/vod/at/xml"
-    },
-    {
-      "key": "qist__afasu.com__3e4a4b35670b",
-      "field": "api",
-      "url": "http://www.afasu.com/api/xml.php"
-    },
-    {
-      "key": "qist__lbapi9.com__7d4693df454c",
-      "field": "playUrl",
-      "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
-    },
-    {
-      "key": "qist__bt4.cc__78bf822fa849",
-      "field": "api",
-      "url": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/"
-    },
-    {
-      "key": "qist__lbapiby.com__f74964c6fc16",
-      "field": "api",
-      "url": "http://lbapiby.com/api.php/provide/vod/at/xml"
     },
     {
       "key": "pray__非凡__934522310547",
@@ -12524,26 +12421,16 @@
       "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
     },
     {
-      "key": "qist__apilj.com__e2475fbaf8a5",
-      "field": "playUrl",
-      "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
-    },
-    {
       "key": "qist__91md.me__5d15632662d6",
-      "field": "playUrl",
-      "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
-    },
-    {
-      "key": "qist__lbapi9.com__7d4693df454c",
       "field": "playUrl",
       "url": "http://127.0.0.1:10079/parse/?thread=0&proxy=&url="
     }
   ],
   "unresolved_references": [],
   "identity": {
-    "preserved": 301,
-    "new": 0,
-    "retired": 0,
+    "preserved": 292,
+    "new": 21,
+    "retired": 9,
     "events": [
       {
         "key": "clun__精品资源站__6a17aea721c3",
@@ -13799,6 +13686,216 @@
         "behavior_changed": false
       },
       {
+        "key": "qist__lf_js_search__d512884c6a50",
+        "source_id": "qist",
+        "original_key": "lf_js_search",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__lf_js_p2p__9f439ce71195",
+        "source_id": "qist",
+        "original_key": "lf_js_p2p",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__lf_js_lf_live__8d4b357b4400",
+        "source_id": "qist",
+        "original_key": "lf_js_lf_live",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Youtube__309106b36449",
+        "source_id": "qist",
+        "original_key": "Youtube",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__配置中心__4b8496b50952",
+        "source_id": "qist",
+        "original_key": "配置中心",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__PushShare__69847b21c0a3",
+        "source_id": "qist",
+        "original_key": "PushShare",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__PikPakShare__b1ab6af12f22",
+        "source_id": "qist",
+        "original_key": "PikPakShare",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__PikPakShare1__6faae478d9e2",
+        "source_id": "qist",
+        "original_key": "PikPakShare1",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__PikPakShare18__28fce42c2c07",
+        "source_id": "qist",
+        "original_key": "PikPakShare18",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__SambaShare__2ec044c6abe5",
+        "source_id": "qist",
+        "original_key": "SambaShare",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__csp_BtSow__03b10f0a328e",
+        "source_id": "qist",
+        "original_key": "csp_BtSow",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__csp_BtSearch__e8d7ad6e2298",
+        "source_id": "qist",
+        "original_key": "csp_BtSearch",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__csp_Netflav__8fdd2099aaf4",
+        "source_id": "qist",
+        "original_key": "csp_Netflav",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__SeHuaTang__4198a4d36c73",
+        "source_id": "qist",
+        "original_key": "SeHuaTang",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Xojav__20afb7a3ce0e",
+        "source_id": "qist",
+        "original_key": "Xojav",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Cable__a5980ee2b6ed",
+        "source_id": "qist",
+        "original_key": "Cable",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__AvTime__5b8978d643a4",
+        "source_id": "qist",
+        "original_key": "AvTime",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Top888__df0f86c9e743",
+        "source_id": "qist",
+        "original_key": "Top888",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__csp_JavBus__08ee6201dfc8",
+        "source_id": "qist",
+        "original_key": "csp_JavBus",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__csp_JavDb__585b3f96504d",
+        "source_id": "qist",
+        "original_key": "csp_JavDb",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__泥巴__39d3352a0d4e",
+        "source_id": "qist",
+        "original_key": "泥巴",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__玩偶__53e60ce1ad91",
+        "source_id": "qist",
+        "original_key": "玩偶",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__18AV__c73762191b6f",
+        "source_id": "qist",
+        "original_key": "18AV",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Jable__47b8851cea6a",
+        "source_id": "qist",
+        "original_key": "Jable",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__MissAV__9e8176c1f5f0",
+        "source_id": "qist",
+        "original_key": "MissAV",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__Hanime__8d61ada770d9",
+        "source_id": "qist",
+        "original_key": "Hanime",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__drpy_js_ss直播__7dadaed04e3f",
+        "source_id": "qist",
+        "original_key": "drpy_js_ss直播",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__drpy_js_Missav__631a465d1f6e",
+        "source_id": "qist",
+        "original_key": "drpy_js_Missav",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
+        "source_id": "qist",
+        "original_key": "drpy_js_玩偶姐姐",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__drpy_js_朱古力__2e6e19edb220",
+        "source_id": "qist",
+        "original_key": "drpy_js_朱古力",
+        "method": "exact_behavior",
+        "behavior_changed": false
+      },
+      {
         "key": "qist__155zy.com__7c937c0137f1",
         "source_id": "qist",
         "original_key": "155zy.com",
@@ -13809,13 +13906,6 @@
         "key": "qist__jkunzy.com__2b2158e41eb4",
         "source_id": "qist",
         "original_key": "jkunzy.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__lebozy.com__2f43fe8c409a",
-        "source_id": "qist",
-        "original_key": "lebozy.com",
         "method": "exact_behavior",
         "behavior_changed": false
       },
@@ -13876,27 +13966,6 @@
         "behavior_changed": false
       },
       {
-        "key": "qist__lajiaozy.com__4bf7a954be0b",
-        "source_id": "qist",
-        "original_key": "lajiaozy.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__量子__baae36f51844",
-        "source_id": "qist",
-        "original_key": "量子",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__非凡__3c1e0fa5c632",
-        "source_id": "qist",
-        "original_key": "非凡",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
         "key": "qist__ffzy.tv__8322460bc118",
         "source_id": "qist",
         "original_key": "ffzy.tv",
@@ -13907,20 +13976,6 @@
         "key": "qist__玉兔资源__e0c742d2bca0",
         "source_id": "qist",
         "original_key": "玉兔资源",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__wmcj8.com__277cfb504e3d",
-        "source_id": "qist",
-        "original_key": "wmcj8.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__apilj.com__e2475fbaf8a5",
-        "source_id": "qist",
-        "original_key": "apilj.com",
         "method": "exact_behavior",
         "behavior_changed": false
       },
@@ -13942,13 +13997,6 @@
         "key": "qist__api.11bat.com__fe5c232d473f",
         "source_id": "qist",
         "original_key": "api.11bat.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__afasu.com__3e4a4b35670b",
-        "source_id": "qist",
-        "original_key": "afasu.com",
         "method": "exact_behavior",
         "behavior_changed": false
       },
@@ -13981,30 +14029,9 @@
         "behavior_changed": false
       },
       {
-        "key": "qist__lbapi9.com__7d4693df454c",
+        "key": "qist__push_agent__ae3a1148626f",
         "source_id": "qist",
-        "original_key": "lbapi9.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__bt4.cc__78bf822fa849",
-        "source_id": "qist",
-        "original_key": "bt4.cc",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__lbapiby.com__f74964c6fc16",
-        "source_id": "qist",
-        "original_key": "lbapiby.com",
-        "method": "exact_behavior",
-        "behavior_changed": false
-      },
-      {
-        "key": "qist__pgxdy.com__a2b67209b40f",
-        "source_id": "qist",
-        "original_key": "pgxdy.com",
+        "original_key": "push_agent",
         "method": "exact_behavior",
         "behavior_changed": false
       },
@@ -14436,230 +14463,591 @@
         "behavior_changed": false
       },
       {
-        "key": "qist__lf_js_search__d512884c6a50",
+        "key": "qist__量子__baae36f51844",
         "source_id": "qist",
-        "original_key": "lf_js_search",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__lf_js_p2p__9f439ce71195",
-        "source_id": "qist",
-        "original_key": "lf_js_p2p",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__lf_js_lf_live__8d4b357b4400",
-        "source_id": "qist",
-        "original_key": "lf_js_lf_live",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Youtube__309106b36449",
-        "source_id": "qist",
-        "original_key": "Youtube",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__配置中心__4b8496b50952",
-        "source_id": "qist",
-        "original_key": "配置中心",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__PushShare__69847b21c0a3",
-        "source_id": "qist",
-        "original_key": "PushShare",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__PikPakShare__b1ab6af12f22",
-        "source_id": "qist",
-        "original_key": "PikPakShare",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__PikPakShare1__6faae478d9e2",
-        "source_id": "qist",
-        "original_key": "PikPakShare1",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__PikPakShare18__28fce42c2c07",
-        "source_id": "qist",
-        "original_key": "PikPakShare18",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__SambaShare__2ec044c6abe5",
-        "source_id": "qist",
-        "original_key": "SambaShare",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__csp_BtSow__03b10f0a328e",
-        "source_id": "qist",
-        "original_key": "csp_BtSow",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__csp_BtSearch__e8d7ad6e2298",
-        "source_id": "qist",
-        "original_key": "csp_BtSearch",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__csp_Netflav__8fdd2099aaf4",
-        "source_id": "qist",
-        "original_key": "csp_Netflav",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__SeHuaTang__4198a4d36c73",
-        "source_id": "qist",
-        "original_key": "SeHuaTang",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Xojav__20afb7a3ce0e",
-        "source_id": "qist",
-        "original_key": "Xojav",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Cable__a5980ee2b6ed",
-        "source_id": "qist",
-        "original_key": "Cable",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__AvTime__5b8978d643a4",
-        "source_id": "qist",
-        "original_key": "AvTime",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Top888__df0f86c9e743",
-        "source_id": "qist",
-        "original_key": "Top888",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__csp_JavBus__08ee6201dfc8",
-        "source_id": "qist",
-        "original_key": "csp_JavBus",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__csp_JavDb__585b3f96504d",
-        "source_id": "qist",
-        "original_key": "csp_JavDb",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__泥巴__39d3352a0d4e",
-        "source_id": "qist",
-        "original_key": "泥巴",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__玩偶__53e60ce1ad91",
-        "source_id": "qist",
-        "original_key": "玩偶",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__18AV__c73762191b6f",
-        "source_id": "qist",
-        "original_key": "18AV",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Jable__47b8851cea6a",
-        "source_id": "qist",
-        "original_key": "Jable",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__MissAV__9e8176c1f5f0",
-        "source_id": "qist",
-        "original_key": "MissAV",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__Hanime__8d61ada770d9",
-        "source_id": "qist",
-        "original_key": "Hanime",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
-      },
-      {
-        "key": "qist__drpy_js_ss直播__7dadaed04e3f",
-        "source_id": "qist",
-        "original_key": "drpy_js_ss直播",
+        "original_key": "量子",
         "method": "unique_source_key",
         "behavior_changed": true
       },
       {
-        "key": "qist__drpy_js_Missav__631a465d1f6e",
+        "key": "qist__非凡__3c1e0fa5c632",
         "source_id": "qist",
-        "original_key": "drpy_js_Missav",
+        "original_key": "非凡",
         "method": "unique_source_key",
         "behavior_changed": true
       },
       {
-        "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
+        "key": "qist__drpy_js_91porn__3a3e61cd971a",
         "source_id": "qist",
-        "original_key": "drpy_js_玩偶姐姐",
-        "method": "unique_source_key",
-        "behavior_changed": true
+        "original_key": "drpy_js_91porn",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
       },
       {
-        "key": "qist__drpy_js_朱古力__2e6e19edb220",
+        "key": "qist__drpy_js_xvideos__b38c619a3b5a",
         "source_id": "qist",
-        "original_key": "drpy_js_朱古力",
-        "method": "unique_source_key",
-        "behavior_changed": true
+        "original_key": "drpy_js_xvideos",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
       },
       {
-        "key": "qist__push_agent__ae3a1148626f",
+        "key": "qist__drpy_js_pornhub__b3ef452d94ea",
         "source_id": "qist",
-        "original_key": "push_agent",
-        "method": "unique_api_and_engine",
-        "behavior_changed": true
+        "original_key": "drpy_js_pornhub",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_久久瑟瑟__b3902a1481f4",
+        "source_id": "qist",
+        "original_key": "py_久久瑟瑟",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_R星精选__83735125a04e",
+        "source_id": "qist",
+        "original_key": "py_R星精选",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_ts7v__da6f7dfbc745",
+        "source_id": "qist",
+        "original_key": "py_ts7v",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_超短剧__aa4f99317df5",
+        "source_id": "qist",
+        "original_key": "py_超短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_西瓜短剧__7e1cf153f688",
+        "source_id": "qist",
+        "original_key": "py_西瓜短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_咪咕AI__93c6a0d4bd12",
+        "source_id": "qist",
+        "original_key": "py_咪咕AI",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_芒果AI__64d488f2b1b8",
+        "source_id": "qist",
+        "original_key": "py_芒果AI",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_柚子短剧__15e7af6d8955",
+        "source_id": "qist",
+        "original_key": "py_柚子短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_橙子短剧__7820791ce1b9",
+        "source_id": "qist",
+        "original_key": "py_橙子短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_橙果短剧__86e5b3e46a66",
+        "source_id": "qist",
+        "original_key": "py_橙果短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_黄桃短剧__e05361e68ccd",
+        "source_id": "qist",
+        "original_key": "py_黄桃短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_小钢炮__c94030999a0c",
+        "source_id": "qist",
+        "original_key": "py_小钢炮",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_野果短剧__351024918244",
+        "source_id": "qist",
+        "original_key": "py_野果短剧",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__py_黄果__9b3d5cb8a7c9",
+        "source_id": "qist",
+        "original_key": "py_黄果",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__aosikazy.com__80834618e434",
+        "source_id": "qist",
+        "original_key": "aosikazy.com",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__hongniuzy.com__bb71481a3106",
+        "source_id": "qist",
+        "original_key": "hongniuzy.com",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__ckzy.me__4d708d1c88e7",
+        "source_id": "qist",
+        "original_key": "ckzy.me",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
+      },
+      {
+        "key": "qist__www.pgxdy.com__62dcdd064024",
+        "source_id": "qist",
+        "original_key": "www.pgxdy.com",
+        "method": "new_or_ambiguous",
+        "behavior_changed": false
       }
     ],
     "ordering": "来源优先级 → API/CSP/JS/Python → 原有顺序；新入口追加到同组",
     "note": "配置标识稳定性不等于播放器收藏或实际播放已验收"
   },
   "changes": {
-    "added": [],
-    "removed": [],
+    "added": [
+      {
+        "key": "qist__aosikazy.com__80834618e434",
+        "name": "奥斯卡 [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__hongniuzy.com__bb71481a3106",
+        "name": "红牛 [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__ckzy.me__4d708d1c88e7",
+        "name": "CK资源 [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__www.pgxdy.com__62dcdd064024",
+        "name": "黄AV [三源/API]",
+        "type": 0,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__drpy_js_91porn__3a3e61cd971a",
+        "name": "91porn [三源/JS]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__drpy_js_xvideos__b38c619a3b5a",
+        "name": "Xvideos [三源/JS]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+        "name": "Pornhub [三源/JS]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_久久瑟瑟__b3902a1481f4",
+        "name": "久久瑟瑟 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_R星精选__83735125a04e",
+        "name": "R星精选 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_ts7v__da6f7dfbc745",
+        "name": "ts7v [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_超短剧__aa4f99317df5",
+        "name": "超短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_西瓜短剧__7e1cf153f688",
+        "name": "西瓜短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_咪咕AI__93c6a0d4bd12",
+        "name": "咪咕AI [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_芒果AI__64d488f2b1b8",
+        "name": "芒果AI [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_柚子短剧__15e7af6d8955",
+        "name": "柚子短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_橙子短剧__7820791ce1b9",
+        "name": "橙子短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_橙果短剧__86e5b3e46a66",
+        "name": "橙果短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_黄桃短剧__e05361e68ccd",
+        "name": "黄桃短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_小钢炮__c94030999a0c",
+        "name": "小钢炮 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_野果短剧__351024918244",
+        "name": "野果短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__py_黄果__9b3d5cb8a7c9",
+        "name": "黄果 • 短剧 [三源/Python]",
+        "type": 3,
+        "source_id": "qist"
+      }
+    ],
+    "removed": [
+      {
+        "key": "qist__lebozy.com__2f43fe8c409a",
+        "name": "💕乐播(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__lajiaozy.com__4bf7a954be0b",
+        "name": "辣椒(FQ) [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__wmcj8.com__277cfb504e3d",
+        "name": "成人05 [三源/API]",
+        "type": 0,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__apilj.com__e2475fbaf8a5",
+        "name": "成人06 [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__afasu.com__3e4a4b35670b",
+        "name": "成人25 [三源/API]",
+        "type": 0,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__lbapi9.com__7d4693df454c",
+        "name": "成人26 [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__bt4.cc__78bf822fa849",
+        "name": "★91麻豆②(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__lbapiby.com__f74964c6fc16",
+        "name": "★AIvin(直连) [三源/API]",
+        "type": 0,
+        "source_id": "qist"
+      },
+      {
+        "key": "qist__pgxdy.com__a2b67209b40f",
+        "name": "★黄AV(直连) [三源/API]",
+        "type": 0,
+        "source_id": "qist"
+      }
+    ],
     "updated": [
+      {
+        "key": "qist__senlinzy.com__a7b57a50f6c1",
+        "name": "♥森林(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "♥森林(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 182,
+        "position": 181
+      },
+      {
+        "key": "qist__didizy.com__1129b6d5c2fe",
+        "name": "♥滴滴(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "♥滴滴(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 183,
+        "position": 182
+      },
+      {
+        "key": "qist__vnzyz.com__125902a0d3bc",
+        "name": "💕越南(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "💕越南(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 184,
+        "position": 183
+      },
+      {
+        "key": "qist__laosebizy.com__8524c6266ae0",
+        "name": "💕老色逼(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "💕老色逼(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 185,
+        "position": 184
+      },
+      {
+        "key": "qist__fhapi9.com__49633ab54bf5",
+        "name": "★废柴(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "★废柴(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 186,
+        "position": 185
+      },
+      {
+        "key": "qist__madouse.la__ca3215c34189",
+        "name": "★魔法(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "★魔法(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 187,
+        "position": 186
+      },
+      {
+        "key": "qist__jingpinx.com__83c0d784f3b5",
+        "name": "★精品下(直连) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "★精品下(直连) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 188,
+        "position": 187
+      },
+      {
+        "key": "qist__semaozy.com__7a28ccefa0d4",
+        "name": "色猫(FQ) [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "色猫(FQ) [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 189,
+        "position": 188
+      },
+      {
+        "key": "qist__量子__baae36f51844",
+        "name": "量子 [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "量子 [三源/API]",
+        "changed_fields": [
+          "api",
+          "order"
+        ],
+        "previous_position": 191,
+        "position": 189
+      },
+      {
+        "key": "qist__非凡__3c1e0fa5c632",
+        "name": "非凡 [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "非凡 [三源/API]",
+        "changed_fields": [
+          "api",
+          "order"
+        ],
+        "previous_position": 192,
+        "position": 190
+      },
+      {
+        "key": "qist__ffzy.tv__8322460bc118",
+        "name": "非凡2 [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "非凡2 [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 193,
+        "position": 191
+      },
+      {
+        "key": "qist__玉兔资源__e0c742d2bca0",
+        "name": "玉兔资源 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "玉兔资源 [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 194,
+        "position": 192
+      },
+      {
+        "key": "qist__91md.me__5d15632662d6",
+        "name": "91麻豆 [三源/API]",
+        "type": 1,
+        "source_id": "qist",
+        "previous_name": "成人07 [三源/API]",
+        "changed_fields": [
+          "name",
+          "order"
+        ],
+        "previous_position": 197,
+        "position": 193
+      },
+      {
+        "key": "qist__dadiapi.com__6263ee94d763",
+        "name": "成人09 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人09 [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 198,
+        "position": 194
+      },
+      {
+        "key": "qist__api.11bat.com__fe5c232d473f",
+        "name": "成人15 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人15 [三源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 199,
+        "position": 195
+      },
+      {
+        "key": "qist__gdlsp.com__271278b9469a",
+        "name": "香奶儿 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人19 [三源/API]",
+        "changed_fields": [
+          "name",
+          "order"
+        ],
+        "previous_position": 201,
+        "position": 196
+      },
+      {
+        "key": "qist__msnii.com__106a65ab757a",
+        "name": "美少女 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人20 [三源/API]",
+        "changed_fields": [
+          "name",
+          "order"
+        ],
+        "previous_position": 202,
+        "position": 197
+      },
+      {
+        "key": "qist__xrbsp.com__29d1b004bc58",
+        "name": "淫水机 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人21 [三源/API]",
+        "changed_fields": [
+          "name",
+          "order"
+        ],
+        "previous_position": 203,
+        "position": 198
+      },
+      {
+        "key": "qist__kxgav.com__0d499b573f52",
+        "name": "白嫖 [三源/API]",
+        "type": 0,
+        "source_id": "qist",
+        "previous_name": "成人22 [三源/API]",
+        "changed_fields": [
+          "name",
+          "order"
+        ],
+        "previous_position": 204,
+        "position": 199
+      },
       {
         "key": "qist__Youtube__309106b36449",
         "name": "Youtube [三源/CSP]",
@@ -14667,10 +15055,10 @@
         "source_id": "qist",
         "previous_name": "Youtube [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 209,
-        "position": 209
+        "position": 204
       },
       {
         "key": "qist__配置中心__4b8496b50952",
@@ -14679,10 +15067,10 @@
         "source_id": "qist",
         "previous_name": "配置中心 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 210,
-        "position": 210
+        "position": 205
       },
       {
         "key": "qist__PushShare__69847b21c0a3",
@@ -14691,10 +15079,10 @@
         "source_id": "qist",
         "previous_name": "资源分享 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 211,
-        "position": 211
+        "position": 206
       },
       {
         "key": "qist__PikPakShare__b1ab6af12f22",
@@ -14703,10 +15091,10 @@
         "source_id": "qist",
         "previous_name": "PikPak [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 212,
-        "position": 212
+        "position": 207
       },
       {
         "key": "qist__PikPakShare1__6faae478d9e2",
@@ -14715,10 +15103,10 @@
         "source_id": "qist",
         "previous_name": "PikPak1 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 213,
-        "position": 213
+        "position": 208
       },
       {
         "key": "qist__PikPakShare18__28fce42c2c07",
@@ -14727,10 +15115,10 @@
         "source_id": "qist",
         "previous_name": "PikPak18 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 214,
-        "position": 214
+        "position": 209
       },
       {
         "key": "qist__SambaShare__2ec044c6abe5",
@@ -14739,10 +15127,10 @@
         "source_id": "qist",
         "previous_name": "Samba分享 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 215,
-        "position": 215
+        "position": 210
       },
       {
         "key": "qist__csp_BtSow__03b10f0a328e",
@@ -14751,10 +15139,10 @@
         "source_id": "qist",
         "previous_name": "磁力秀 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 216,
-        "position": 216
+        "position": 211
       },
       {
         "key": "qist__csp_BtSearch__e8d7ad6e2298",
@@ -14763,10 +15151,10 @@
         "source_id": "qist",
         "previous_name": "磁力搜 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 217,
-        "position": 217
+        "position": 212
       },
       {
         "key": "qist__csp_Netflav__8fdd2099aaf4",
@@ -14775,10 +15163,10 @@
         "source_id": "qist",
         "previous_name": "Netflav [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 218,
-        "position": 218
+        "position": 213
       },
       {
         "key": "qist__SeHuaTang__4198a4d36c73",
@@ -14787,10 +15175,10 @@
         "source_id": "qist",
         "previous_name": "色花糖 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 219,
-        "position": 219
+        "position": 214
       },
       {
         "key": "qist__Xojav__20afb7a3ce0e",
@@ -14799,10 +15187,10 @@
         "source_id": "qist",
         "previous_name": "XOJav [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 220,
-        "position": 220
+        "position": 215
       },
       {
         "key": "qist__Cable__a5980ee2b6ed",
@@ -14811,10 +15199,10 @@
         "source_id": "qist",
         "previous_name": "CableAV [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 221,
-        "position": 221
+        "position": 216
       },
       {
         "key": "qist__AvTime__5b8978d643a4",
@@ -14823,10 +15211,10 @@
         "source_id": "qist",
         "previous_name": "AvTime [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 222,
-        "position": 222
+        "position": 217
       },
       {
         "key": "qist__Top888__df0f86c9e743",
@@ -14835,10 +15223,10 @@
         "source_id": "qist",
         "previous_name": "Top888 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 223,
-        "position": 223
+        "position": 218
       },
       {
         "key": "qist__csp_JavBus__08ee6201dfc8",
@@ -14847,10 +15235,10 @@
         "source_id": "qist",
         "previous_name": "JavBus [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 224,
-        "position": 224
+        "position": 219
       },
       {
         "key": "qist__csp_JavDb__585b3f96504d",
@@ -14859,10 +15247,10 @@
         "source_id": "qist",
         "previous_name": "JavDb [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 225,
-        "position": 225
+        "position": 220
       },
       {
         "key": "qist__泥巴__39d3352a0d4e",
@@ -14871,10 +15259,10 @@
         "source_id": "qist",
         "previous_name": "泥巴 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 226,
-        "position": 226
+        "position": 221
       },
       {
         "key": "qist__玩偶__53e60ce1ad91",
@@ -14883,10 +15271,10 @@
         "source_id": "qist",
         "previous_name": "玩偶 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 227,
-        "position": 227
+        "position": 222
       },
       {
         "key": "qist__18AV__c73762191b6f",
@@ -14895,10 +15283,10 @@
         "source_id": "qist",
         "previous_name": "18AV [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 228,
-        "position": 228
+        "position": 223
       },
       {
         "key": "qist__Jable__47b8851cea6a",
@@ -14907,10 +15295,10 @@
         "source_id": "qist",
         "previous_name": "Jable [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 229,
-        "position": 229
+        "position": 224
       },
       {
         "key": "qist__MissAV__9e8176c1f5f0",
@@ -14919,10 +15307,10 @@
         "source_id": "qist",
         "previous_name": "MissAV [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 230,
-        "position": 230
+        "position": 225
       },
       {
         "key": "qist__Hanime__8d61ada770d9",
@@ -14931,10 +15319,10 @@
         "source_id": "qist",
         "previous_name": "Hanime [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 231,
-        "position": 231
+        "position": 226
       },
       {
         "key": "qist__push_agent__ae3a1148626f",
@@ -14943,10 +15331,10 @@
         "source_id": "qist",
         "previous_name": "推送 [三源/CSP]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 232,
-        "position": 232
+        "position": 227
       },
       {
         "key": "qist__lf_js_search__d512884c6a50",
@@ -14955,10 +15343,10 @@
         "source_id": "qist",
         "previous_name": "搜索 [三源/JS]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 233,
-        "position": 233
+        "position": 228
       },
       {
         "key": "qist__lf_js_p2p__9f439ce71195",
@@ -14967,10 +15355,10 @@
         "source_id": "qist",
         "previous_name": "磁力 [三源/JS]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 234,
-        "position": 234
+        "position": 229
       },
       {
         "key": "qist__lf_js_lf_live__8d4b357b4400",
@@ -14979,10 +15367,10 @@
         "source_id": "qist",
         "previous_name": "直播 [三源/JS]",
         "changed_fields": [
-          "jar"
+          "order"
         ],
         "previous_position": 235,
-        "position": 235
+        "position": 230
       },
       {
         "key": "qist__drpy_js_ss直播__7dadaed04e3f",
@@ -14991,12 +15379,10 @@
         "source_id": "qist",
         "previous_name": "ss直播 [三源/JS]",
         "changed_fields": [
-          "api",
-          "ext",
-          "jar"
+          "order"
         ],
         "previous_position": 236,
-        "position": 236
+        "position": 231
       },
       {
         "key": "qist__drpy_js_Missav__631a465d1f6e",
@@ -15005,12 +15391,10 @@
         "source_id": "qist",
         "previous_name": "Missav [三源/JS]",
         "changed_fields": [
-          "api",
-          "ext",
-          "jar"
+          "order"
         ],
         "previous_position": 237,
-        "position": 237
+        "position": 232
       },
       {
         "key": "qist__drpy_js_玩偶姐姐__ef3169635d95",
@@ -15019,12 +15403,10 @@
         "source_id": "qist",
         "previous_name": "玩偶姐姐 [三源/JS]",
         "changed_fields": [
-          "api",
-          "ext",
-          "jar"
+          "order"
         ],
         "previous_position": 238,
-        "position": 238
+        "position": 233
       },
       {
         "key": "qist__drpy_js_朱古力__2e6e19edb220",
@@ -15033,12 +15415,742 @@
         "source_id": "qist",
         "previous_name": "朱古力 [三源/JS]",
         "changed_fields": [
-          "api",
-          "ext",
-          "jar"
+          "order"
         ],
         "previous_position": 239,
-        "position": 239
+        "position": 234
+      },
+      {
+        "key": "pray__量子__ced39c07d679",
+        "name": "量子 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "量子 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 240,
+        "position": 252
+      },
+      {
+        "key": "pray__非凡__934522310547",
+        "name": "非凡 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "非凡 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 241,
+        "position": 253
+      },
+      {
+        "key": "pray__玉兔资源__578d1a104fa0",
+        "name": "玉兔资源 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "玉兔资源 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 242,
+        "position": 254
+      },
+      {
+        "key": "pray__kd__44b509b2d34a",
+        "name": "酷豆 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "酷豆 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 243,
+        "position": 255
+      },
+      {
+        "key": "pray__kulunli__85786a02a94d",
+        "name": "酷伦理 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "酷伦理 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 244,
+        "position": 256
+      },
+      {
+        "key": "pray__timizy__39c850cc4ed2",
+        "name": "甜蜜资源 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "甜蜜资源 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 245,
+        "position": 257
+      },
+      {
+        "key": "pray__奥斯卡资源网__1f9a60989445",
+        "name": "奥斯卡资源网 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "奥斯卡资源网 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 246,
+        "position": 258
+      },
+      {
+        "key": "pray__apilj.com__ee5337a851c3",
+        "name": "成人01 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人01 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 247,
+        "position": 259
+      },
+      {
+        "key": "pray__dadiapi.com__571576e8343a",
+        "name": "成人02 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人02 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 248,
+        "position": 260
+      },
+      {
+        "key": "pray__91md.me__9c0823e0baf8",
+        "name": "成人03 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人03 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 249,
+        "position": 261
+      },
+      {
+        "key": "pray__jcspcj8.com__0eead46d5ef2",
+        "name": "成人04 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人04 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 250,
+        "position": 262
+      },
+      {
+        "key": "pray__bttcj.com__61fcbb42791b",
+        "name": "成人05 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人05 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 251,
+        "position": 263
+      },
+      {
+        "key": "pray__cjmygzy.com__c5f075ede4fe",
+        "name": "成人06 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人06 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 252,
+        "position": 264
+      },
+      {
+        "key": "pray__api.sexnguon.com__b8a9168e2eda",
+        "name": "成人07 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人07 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 253,
+        "position": 265
+      },
+      {
+        "key": "pray__feifei67.com__80121672fffb",
+        "name": "成人08 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人08 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 254,
+        "position": 266
+      },
+      {
+        "key": "pray__llzxcj.com__b7f2338065ea",
+        "name": "成人09 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人09 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 255,
+        "position": 267
+      },
+      {
+        "key": "pray__f2dcj6.com__50bc87346e7d",
+        "name": "成人10 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人10 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 256,
+        "position": 268
+      },
+      {
+        "key": "pray__ggmmzy.com__45763d7f5726",
+        "name": "成人11 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人11 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 257,
+        "position": 269
+      },
+      {
+        "key": "pray__fhapi9.com__6aa99788f28e",
+        "name": "成人12 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人12 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 258,
+        "position": 270
+      },
+      {
+        "key": "pray__madouse.la__830751357dfe",
+        "name": "成人13 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人13 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 259,
+        "position": 271
+      },
+      {
+        "key": "pray__lbapiby.com__65a46d4605f5",
+        "name": "成人14 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人14 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 260,
+        "position": 272
+      },
+      {
+        "key": "pray__api.maozyapi.com__50dd53ec7e93",
+        "name": "成人15 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人15 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 261,
+        "position": 273
+      },
+      {
+        "key": "pray__msnii.com__f8026d76e697",
+        "name": "成人16 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人16 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 262,
+        "position": 274
+      },
+      {
+        "key": "pray__gdlsp.com__6d2623c5100d",
+        "name": "成人17 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人17 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 263,
+        "position": 275
+      },
+      {
+        "key": "pray__caiji.huakuiapi.com__c459aae6a4cb",
+        "name": "成人18 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人18 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 264,
+        "position": 276
+      },
+      {
+        "key": "pray__kxgav.com__e18509c6f485",
+        "name": "成人19 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人19 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 265,
+        "position": 277
+      },
+      {
+        "key": "pray__xrbsp.com__0f1d7025fa4c",
+        "name": "成人20 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人20 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 266,
+        "position": 278
+      },
+      {
+        "key": "pray__pgxdy.com__81d08611a00d",
+        "name": "成人21 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人21 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 267,
+        "position": 279
+      },
+      {
+        "key": "pray__afasu.com__fdab9da57169",
+        "name": "成人22 [四源/API]",
+        "type": 0,
+        "source_id": "pray",
+        "previous_name": "成人22 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 268,
+        "position": 280
+      },
+      {
+        "key": "pray__kkzy.me__db069a0434bf",
+        "name": "成人23 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人23 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 269,
+        "position": 281
+      },
+      {
+        "key": "pray__888dav.com__7b3cc51fcff2",
+        "name": "成人24 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人24 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 270,
+        "position": 282
+      },
+      {
+        "key": "pray__apittzy.com__065d5b380762",
+        "name": "成人25 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人25 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 271,
+        "position": 283
+      },
+      {
+        "key": "pray__lbapi9.com__2cdfa2cb3ee4",
+        "name": "成人26 [四源/API]",
+        "type": 1,
+        "source_id": "pray",
+        "previous_name": "成人26 [四源/API]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 272,
+        "position": 284
+      },
+      {
+        "key": "pray__AList__26d9a5167ccd",
+        "name": "AList [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "AList [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 273,
+        "position": 285
+      },
+      {
+        "key": "pray__csp_JavBus__03a434bbd512",
+        "name": "JavBus [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "JavBus [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 274,
+        "position": 286
+      },
+      {
+        "key": "pray__csp_JavDb__768eda254a27",
+        "name": "JavDb [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "JavDb [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 275,
+        "position": 287
+      },
+      {
+        "key": "pray__泥巴__aa56eb201a36",
+        "name": "泥巴 [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "泥巴 [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 276,
+        "position": 288
+      },
+      {
+        "key": "pray__玩偶__2e225e477b3f",
+        "name": "玩偶 [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "玩偶 [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 277,
+        "position": 289
+      },
+      {
+        "key": "pray__18AV__c6cbe8f4102b",
+        "name": "18AV [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "18AV [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 278,
+        "position": 290
+      },
+      {
+        "key": "pray__Jable__aeedbafa4edc",
+        "name": "Jable [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "Jable [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 279,
+        "position": 291
+      },
+      {
+        "key": "pray__MissAV__476573929f73",
+        "name": "MissAV [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "MissAV [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 280,
+        "position": 292
+      },
+      {
+        "key": "pray__Hanime__18a7505a65b7",
+        "name": "Hanime [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "Hanime [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 281,
+        "position": 293
+      },
+      {
+        "key": "pray__国产__d5fe3186f5f3",
+        "name": "顶级国产 [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "顶级国产 [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 282,
+        "position": 294
+      },
+      {
+        "key": "pray__姐姐__f713d3e3f331",
+        "name": "姐姐 [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "姐姐 [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 283,
+        "position": 295
+      },
+      {
+        "key": "pray__push_agent__c5d8d878d316",
+        "name": "推送 [四源/CSP]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "推送 [四源/CSP]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 284,
+        "position": 296
+      },
+      {
+        "key": "pray__lf_js_search__2e47af8d7491",
+        "name": "搜索|lf_search [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "搜索|lf_search [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 285,
+        "position": 297
+      },
+      {
+        "key": "pray__lf_js_p2p__9f1824292b1d",
+        "name": "磁力|lf_p2p [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "磁力|lf_p2p [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 286,
+        "position": 298
+      },
+      {
+        "key": "pray__lf_js_lf_live__ee561b0f3018",
+        "name": "直播|lf_live [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "直播|lf_live [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 287,
+        "position": 299
+      },
+      {
+        "key": "pray__nivod18__d6a3b6005782",
+        "name": "泥巴貓 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "泥巴貓 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 288,
+        "position": 300
+      },
+      {
+        "key": "pray__mtsp_open__f5f8494c93b3",
+        "name": "蜜桃貓 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "蜜桃貓 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 289,
+        "position": 301
+      },
+      {
+        "key": "pray__18av_open__de8819f98c4d",
+        "name": "18av貓 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "18av貓 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 290,
+        "position": 302
+      },
+      {
+        "key": "pray__18A貓__f1dbf8e32da2",
+        "name": "18A貓 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "18A貓 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 291,
+        "position": 303
+      },
+      {
+        "key": "pray__drpy_js_猫了个咪__0056fefa277d",
+        "name": "猫了个咪 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "猫了个咪 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 292,
+        "position": 304
+      },
+      {
+        "key": "pray__drpy_js_跑TV__c1238105f4b4",
+        "name": "跑TV [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "跑TV [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 293,
+        "position": 305
+      },
+      {
+        "key": "pray__drpy_js_18av__917a44efeb87",
+        "name": "18av [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "18av [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 294,
+        "position": 306
+      },
+      {
+        "key": "pray__drpy_js_banan__1bb21259e24c",
+        "name": "banan [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "banan [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 295,
+        "position": 307
+      },
+      {
+        "key": "pray__drpy_js_Missav__4394b61ab2e9",
+        "name": "Missav [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "Missav [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 296,
+        "position": 308
+      },
+      {
+        "key": "pray__drpy_js_玩偶姐姐__1da0387053ae",
+        "name": "玩偶姐姐 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "玩偶姐姐 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 297,
+        "position": 309
+      },
+      {
+        "key": "pray__drpy_js_吸瓜__f6aad9d8bbb9",
+        "name": "吸瓜 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "吸瓜 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 298,
+        "position": 310
+      },
+      {
+        "key": "pray__drpy_js_养端__9131b8ded11a",
+        "name": "养端 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "养端 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 299,
+        "position": 311
+      },
+      {
+        "key": "pray__drpy_js_朱古力__504c2c2b7562",
+        "name": "朱古力 [四源/JS]",
+        "type": 3,
+        "source_id": "pray",
+        "previous_name": "朱古力 [四源/JS]",
+        "changed_fields": [
+          "order"
+        ],
+        "previous_position": 300,
+        "position": 312
       }
     ]
   },
@@ -15060,8 +16172,8 @@
     "playback": "not tested"
   },
   "file_sha256": {
-    "tvbox.json": "3e36cf5743918003dd62df2a1ab376b9e438feec910fc3e84e1d3af6c8136b20",
-    "content.json": "13dadceb1737cea8e7da92a433ed4bb09cc5b0771edf027155827436eaab797f",
-    "manifest.json": "d5446126c3cfc02ec94ff906e1e2fca62568d0eaf2e19849cf765fe16eb3228f"
+    "tvbox.json": "6621fec4ef28f43c5ca75fca98ccd589f2f13efc5320728ef01e1592d7b296b2",
+    "content.json": "895506361fef0d9cdd63877100bee4e645d4b30726f38b2488ed2fe1888b3357",
+    "manifest.json": "fc7d00bfeac757a5111eb5d8f97c9ff8a1faff5eebc277b9a23813aa5c176fbf"
   }
 }

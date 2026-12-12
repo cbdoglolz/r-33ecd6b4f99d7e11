@@ -1936,14 +1936,6 @@
       "filterable": 1
     },
     {
-      "key": "qist__lebozy.com__2f43fe8c409a",
-      "name": "💕乐播(直连) [三源/API]",
-      "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/?ac=list",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
       "key": "qist__senlinzy.com__a7b57a50f6c1",
       "name": "♥森林(直连) [三源/API]",
       "type": 1,
@@ -2008,18 +2000,10 @@
       "filterable": 1
     },
     {
-      "key": "qist__lajiaozy.com__4bf7a954be0b",
-      "name": "辣椒(FQ) [三源/API]",
-      "type": 1,
-      "api": "https://apilj.com/api.php/provide/vod/at/json/?ac=list",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
       "key": "qist__量子__baae36f51844",
       "name": "量子 [三源/API]",
       "type": 1,
-      "api": "https://cj.lziapi.com/api.php/provide/vod",
+      "api": "https://lzzyapi.com/api.php/provide/vod/",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
       "searchable": 1,
       "changeable": 1
@@ -2028,7 +2012,7 @@
       "key": "qist__非凡__3c1e0fa5c632",
       "name": "非凡 [三源/API]",
       "type": 1,
-      "api": "http://cj.ffzyapi.com/api.php/provide/vod",
+      "api": "https://api.ffzyapi.com/api.php/provide/vod/",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
       "searchable": 1,
       "changeable": 1
@@ -2055,41 +2039,8 @@
       "quickSearch": 1
     },
     {
-      "key": "qist__wmcj8.com__277cfb504e3d",
-      "name": "成人05 [三源/API]",
-      "type": 0,
-      "api": "http://wmcj8.com/inc/sapi.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
-      "key": "qist__apilj.com__e2475fbaf8a5",
-      "name": "成人06 [三源/API]",
-      "type": 1,
-      "api": "http://apilj.com/api.php/provide/vod/at/json/",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
       "key": "qist__91md.me__5d15632662d6",
-      "name": "成人07 [三源/API]",
+      "name": "91麻豆 [三源/API]",
       "type": 1,
       "api": "http://91md.me/api.php/provide/vod/",
       "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
@@ -2137,24 +2088,8 @@
       }
     },
     {
-      "key": "qist__afasu.com__3e4a4b35670b",
-      "name": "成人25 [三源/API]",
-      "type": 0,
-      "api": "http://www.afasu.com/api/xml.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      },
-      "header": {
-        "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
-        "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
       "key": "qist__gdlsp.com__271278b9469a",
-      "name": "成人19 [三源/API]",
+      "name": "香奶儿 [三源/API]",
       "type": 0,
       "api": "https://www.gdlsp.com/api/xml.php",
       "searchable": 1,
@@ -2170,7 +2105,7 @@
     },
     {
       "key": "qist__msnii.com__106a65ab757a",
-      "name": "成人20 [三源/API]",
+      "name": "美少女 [三源/API]",
       "type": 0,
       "api": "https://www.msnii.com/api/xml.php",
       "searchable": 1,
@@ -2186,7 +2121,7 @@
     },
     {
       "key": "qist__xrbsp.com__29d1b004bc58",
-      "name": "成人21 [三源/API]",
+      "name": "淫水机 [三源/API]",
       "type": 0,
       "api": "https://www.xrbsp.com/api/xml.php",
       "searchable": 1,
@@ -2202,7 +2137,7 @@
     },
     {
       "key": "qist__kxgav.com__0d499b573f52",
-      "name": "成人22 [三源/API]",
+      "name": "白嫖 [三源/API]",
       "type": 0,
       "api": "https://www.kxgav.com/api/xml.php",
       "searchable": 1,
@@ -2217,11 +2152,34 @@
       }
     },
     {
-      "key": "qist__lbapi9.com__7d4693df454c",
-      "name": "成人26 [三源/API]",
+      "key": "qist__aosikazy.com__80834618e434",
+      "name": "奥斯卡 [三源/API]",
       "type": 1,
-      "api": "https://lbapi9.com/api.php/provide/vod/",
-      "playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=",
+      "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qist__hongniuzy.com__bb71481a3106",
+      "name": "红牛 [三源/API]",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qist__ckzy.me__4d708d1c88e7",
+      "name": "CK资源 [三源/API]",
+      "type": 1,
+      "api": "https://ckzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 1
+    },
+    {
+      "key": "qist__www.pgxdy.com__62dcdd064024",
+      "name": "黄AV [三源/API]",
+      "type": 0,
+      "api": "https://www.pgxdy.com/api/xml.php",
       "searchable": 1,
       "recordable": 0,
       "style": {
@@ -2231,38 +2189,6 @@
       "header": {
         "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7",
         "User-Agent": "Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"
-      }
-    },
-    {
-      "key": "qist__bt4.cc__78bf822fa849",
-      "name": "★91麻豆②(直连) [三源/API]",
-      "type": 1,
-      "api": "http://bt4.cc/api.php/provide/vod/from/mdm3u8/",
-      "searchable": 1,
-      "filterable": 1
-    },
-    {
-      "key": "qist__lbapiby.com__f74964c6fc16",
-      "name": "★AIvin(直连) [三源/API]",
-      "type": 0,
-      "api": "http://lbapiby.com/api.php/provide/vod/at/xml",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
-      }
-    },
-    {
-      "key": "qist__pgxdy.com__a2b67209b40f",
-      "name": "★黄AV(直连) [三源/API]",
-      "type": 0,
-      "api": "https://www.pgxdy.com/api/xml.php",
-      "searchable": 1,
-      "recordable": 0,
-      "style": {
-        "type": "rect",
-        "ratio": 1.33
       }
     },
     {
@@ -2569,6 +2495,193 @@
       "name": "朱古力 [三源/JS]",
       "type": 3,
       "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/朱古力.js",
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__drpy_js_91porn__3a3e61cd971a",
+      "name": "91porn [三源/JS]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/91porn.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__drpy_js_xvideos__b38c619a3b5a",
+      "name": "Xvideos [三源/JS]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/xvideos.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__drpy_js_pornhub__b3ef452d94ea",
+      "name": "Pornhub [三源/JS]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/js/pornhub.js",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_久久瑟瑟__b3902a1481f4",
+      "name": "久久瑟瑟 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/久久瑟瑟.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_R星精选__83735125a04e",
+      "name": "R星精选 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/R星精选.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_ts7v__da6f7dfbc745",
+      "name": "ts7v [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/ts7v.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_超短剧__aa4f99317df5",
+      "name": "超短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/超短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_西瓜短剧__7e1cf153f688",
+      "name": "西瓜短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/西瓜短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_咪咕AI__93c6a0d4bd12",
+      "name": "咪咕AI [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/咪咕AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_芒果AI__64d488f2b1b8",
+      "name": "芒果AI [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/芒果AI.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_柚子短剧__15e7af6d8955",
+      "name": "柚子短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/柚子短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_橙子短剧__7820791ce1b9",
+      "name": "橙子短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/橙子短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_橙果短剧__86e5b3e46a66",
+      "name": "橙果短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/橙果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_黄桃短剧__e05361e68ccd",
+      "name": "黄桃短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/黄桃短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_小钢炮__c94030999a0c",
+      "name": "小钢炮 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/小钢炮.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_野果短剧__351024918244",
+      "name": "野果短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/野果短剧.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
+      "key": "qist__py_黄果__9b3d5cb8a7c9",
+      "name": "黄果 • 短剧 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/黄果.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
       "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
