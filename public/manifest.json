@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "version": "f6e3aafef8b167d86073acd294f852261d5170f9588aa977e3edca5987c156e1",
+  "version": "a3273cfbb685c9db0a1716175e88bda2deb08702d88cad82d26eed4f68e3e75e",
   "sites": [
     {
       "source_id": "clun",
@@ -4253,6 +4253,23 @@
       "tool_reason": null
     },
     {
+      "source_id": "qist",
+      "source_label": "三源",
+      "requested_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+      "used_url": "https://raw.githubusercontent.com/qist/tvbox/master/9918.json",
+      "original_key": "py_36直播",
+      "original_name": "36直播",
+      "type": 3,
+      "engine": "Python",
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2",
+      "behavior_sha256": "3ce437ac6d1d28c633a96ed5816f82607b48d75102f865a49934061c35915ad8",
+      "key": "qist__py_36直播__3ce437ac6d1d",
+      "name": "36直播 [三源/Python]",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/36直播.py",
+      "status": "retained",
+      "tool_reason": null
+    },
+    {
       "source_id": "pray",
       "source_label": "四源",
       "requested_url": "https://raw.githubusercontent.com/prayby/TVbox/master/9918.json",
@@ -7143,6 +7160,15 @@
       "api": "csp_Push",
       "engine": "CSP",
       "behavior_sha256": "92a0a18645b9e161adb2e7f0903098bfea425996b03c378bd4ea3262dc65a2df",
+      "active": true
+    },
+    {
+      "key": "qist__py_36直播__3ce437ac6d1d",
+      "source_id": "qist",
+      "original_key": "py_36直播",
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/36直播.py",
+      "engine": "Python",
+      "behavior_sha256": "3ce437ac6d1d28c633a96ed5816f82607b48d75102f865a49934061c35915ad8",
       "active": true
     },
     {

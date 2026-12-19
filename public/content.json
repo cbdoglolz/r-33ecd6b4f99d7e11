@@ -2418,6 +2418,17 @@
       "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
     },
     {
+      "key": "qist__py_36直播__3ce437ac6d1d",
+      "name": "36直播 [三源/Python]",
+      "type": 3,
+      "api": "https://raw.githubusercontent.com/qist/tvbox/master/py/36直播.py",
+      "searchable": 1,
+      "quickSearch": 1,
+      "changeable": 1,
+      "timeout": 60,
+      "jar": "https://raw.githubusercontent.com/qist/tvbox/master/jar/pg_spider.jar;md5;68c5f3520b33837ef177900f8bc0b2b2"
+    },
+    {
       "key": "pray__量子__ced39c07d679",
       "name": "量子 [四源/API]",
       "type": 0,
